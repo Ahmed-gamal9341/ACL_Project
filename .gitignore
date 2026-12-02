@@ -1,0 +1,5 @@
+.venv/
+.env
+.streamlit/secrets.toml
+milestone2/config.txt
+__pycache__/

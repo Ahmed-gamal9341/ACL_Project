@@ -1,0 +1,1 @@
+MODEL_PATH = Path(__file__).parent / "models" / "podium_model.joblib"
