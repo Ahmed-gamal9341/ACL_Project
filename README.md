@@ -4,7 +4,7 @@ F1 Race Desk is a Streamlit app for historical Formula 1 questions and pre-race 
 
 ## Run the app
 
-Run the commands from the project root, on the `Milestone3` branch. The examples use Windows PowerShell. Start the Neo4j instance that contains the Milestone 2 graph.
+Run the commands in Windows PowerShell from the project root. Start the Neo4j instance that contains the Milestone 2 graph.
 
 1. Create a Python environment if the project does not already have one. Use the same scikit-learn version that produced the saved Milestone 1 model.
 
@@ -86,27 +86,3 @@ A graph-backed prediction identifies the driver, constructor and race in the sam
 | Constructor recent form | Mean number of podium finishes per race over the constructor's last up to five Grand Prix appearances earlier that season. |
 
 Grid and qualifying are known before the race. Standings and form use earlier races. Historical prefill uses Grand Prix points and excludes sprints. At a season opener the points values start at zero and ranks or recent form may require manual input. The fitted pipeline returns a podium probability and compares it with the saved validation threshold. Actual finish is displayed separately when available. Local SHAP contributions and earlier circuit facts support the explanation.
-
-## Reproduce the report
-
-Keep `evaluation/` beside `app.py`. From the project root, with the same Neo4j database, model bundle and Groq settings, run the applicable stages.
-
-| Stage | Command after `..venvScriptspython.exe` | Main output in `evaluation/results/` |
-| --- | --- | --- |
-| Intent classification | `.evaluationevaluate.py intent` | Accuracy, per-question predictions and both confusion matrices |
-| Grounded QA | `.evaluationevaluate.py qa` | Retrieval outcomes and paired zero-shot/few-shot model answers |
-| Prediction explanations | `.evaluationevaluate.py prediction` | Probabilities, classes, official finishes and explanation outputs |
-| Qualitative review | `.evaluationevaluate.py ratings` | Printed responses and `qualitative_two_raters.csv` |
-| Aggregate results | `.evaluationevaluate.py summary` | `llm_summary.csv` and `refusal_summary.csv` |
-
-The labeled files are `intent_questions.csv`, `qa_cases.csv`, `prediction_cases.csv` and `rating_cases.csv` in `evaluation/`. QA gold facts come from running the correct parameterized template against Neo4j at evaluation time. Fill in the correctness, faithfulness and explanation-fidelity fields on the relevant exports before running `summary`. The qualitative workbook records 1–5 fluency scores and Y/N causal-language flags. API fallbacks are recorded separately from successful generations.
-
-For the targeted before-and-after comparison, keep the original outputs and rerun `qa` with the extra evidence-scope rule in `ANSWER_RULES`. Use the same test cases, graph data and three models, and compare the zero-shot outputs. Running a stage again can overwrite that stage's output files.
-
-Open `F1_Race_Desk_Milestone_3_Report.docx` for the architecture, intent table, metrics, qualitative summary, error analysis and figures. Open `F1_Race_Desk_Raters_Completed.xlsx` for the individual responses and ratings.
-
-## Submission
-
-Include the app and its supporting source, the graph importer and data access instructions, the fitted model or its reproducible export steps, the evaluator and labeled test CSVs, this README, the report, and the ratings workbook. Keep actual credentials out of the repository, including any dataset ZIP that contains a populated importer configuration.
-
-Submit the repository on the `Milestone3` branch using the [Milestone 3 form](https://forms.gle/A43ddkNJEt3CJ8p67). Keep it private until the TA is present, then make it public during the first five minutes of the evaluation as instructed.
