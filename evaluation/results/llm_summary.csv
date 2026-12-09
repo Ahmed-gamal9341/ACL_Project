@@ -1,0 +1,10 @@
+model,prompt_style,successful_calls,api_errors,correct_mean,correct_scored,faithful_mean,faithful_scored,explanation_fidelity_mean,explanation_fidelity_scored,latency_seconds_mean,latency_seconds_scored,input_tokens_mean,input_tokens_scored,output_tokens_mean,output_tokens_scored
+openai/gpt-oss-120b,Few-shot,31,0,,0,,0,,0,1.2966451612903225,31,505.48387096774195,31,146.1290322580645,31
+openai/gpt-oss-120b,Zero-shot,31,0,,0,,0,,0,1.3570645161290327,31,341.48387096774195,31,243.67741935483872,31
+openai/gpt-oss-20b,Few-shot,31,0,,0,,0,,0,1.0797096774193549,31,505.48387096774195,31,206.03225806451613,31
+openai/gpt-oss-20b,Zero-shot,31,0,,0,,0,,0,1.7291612903225806,31,341.48387096774195,31,263.93548387096774,31
+qwen/qwen3.8-27b,Few-shot,31,0,,0,,0,,0,0.9835806451612902,31,470.741935483871,31,42.03225806451613,31
+qwen/qwen3.8-27b,Zero-shot,31,0,,0,,0,,0,1.0675806451612904,31,296.741935483871,31,72.6774193548387,31
+openai/gpt-oss-120b,Explanation,5,0,,0,,0,,0,4.3352,5,672.4,5,1184.2,5
+openai/gpt-oss-20b,Explanation,5,0,,0,,0,,0,3.5622,5,672.4,5,1298.0,5
+qwen/qwen3.8-27b,Explanation,4,1,,0,,0,,0,2.1870000000000003,4,685.25,4,569.25,4

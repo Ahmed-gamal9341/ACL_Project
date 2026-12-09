@@ -1,0 +1,35 @@
+id,question,intent,expected,setup_1,setup_2,gold_question
+Q01,What was Button’s Grand Prix points tally for 2009?,driver_season_points,answer,,,What was Button’s Grand Prix points tally for 2009?
+Q02,Give the scoring total for George Russell across 2023.,driver_season_points,answer,,,Give the scoring total for George Russell across 2023.
+Q03,How many wins and points did Fernando Alonso collect in 2006?,driver_season_points,answer,,,How many wins and points did Fernando Alonso collect in 2006?
+Q04,How many times did Fernando Alonso finish in the top three over the 2012 season?,driver_season_podiums,answer,,,How many times did Fernando Alonso finish in the top three over the 2012 season?
+Q05,Give the number of podiums for George Russell in 2022.,driver_season_podiums,answer,,,Give the number of podiums for George Russell in 2022.
+Q06,Count Oscar Piastri’s podium finishes for 2024.,driver_season_podiums,answer,,,Count Oscar Piastri’s podium finishes for 2024.
+Q07,Count all Williams podium finishes in 2014.,constructor_podiums,answer,,,Count all Williams podium finishes in 2014.
+Q08,How many times did a Mercedes car finish on the podium in 2016?,constructor_podiums,answer,,,How many times did a Mercedes car finish on the podium in 2016?
+Q09,Give Aston Martin’s podium total in 2023.,constructor_podiums,answer,,,Give Aston Martin’s podium total in 2023.
+Q10,Which drivers switched constructors from 2017 to 2018?,primary_team_changes,answer,,,Which drivers switched constructors from 2017 to 2018?
+Q11,List driver team changes between the 2022 and 2023 seasons.,primary_team_changes,answer,,,List driver team changes between the 2022 and 2023 seasons.
+Q12,Which drivers changed teams from 2013 to 2014?,primary_team_changes,answer,,,Which drivers changed teams from 2013 to 2014?
+Q13,"Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?",teammate_head_to_head,answer,,,"Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?"
+Q14,Compare teammates Fernando Alonso and Felipe Massa at Ferrari.,teammate_head_to_head,answer,,,Compare teammates Fernando Alonso and Felipe Massa at Ferrari.
+Q15,Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari.,teammate_head_to_head,answer,,,Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari.
+Q16,Name the three podium finishers at the 2018 Mexican Grand Prix.,race_podium,answer,,,Name the three podium finishers at the 2018 Mexican Grand Prix.
+Q17,Who took the podium at the 2022 Hungarian Grand Prix?,race_podium,answer,,,Who took the podium at the 2022 Hungarian Grand Prix?
+Q18,Give me the top 3 at the 2021 French Grand Prix.,race_podium,answer,,,Give me the top 3 at the 2021 French Grand Prix.
+Q19,List races held at the Hungaroring from 2018 to 2022.,circuit_races,answer,,,List races held at the Hungaroring from 2018 to 2022.
+Q20,Which races were held at Interlagos between 2015 and 2019?,circuit_races,answer,,,Which races were held at Interlagos between 2015 and 2019?
+Q21,Which events were hosted by Suzuka between 2008 and 2012?,circuit_races,answer,,,Which events were hosted by Suzuka between 2008 and 2012?
+Q22,Who gained the most positions from the grid at the 2022 Belgian Grand Prix?,grid_gains,answer,,,Who gained the most positions from the grid at the 2022 Belgian Grand Prix?
+Q23,Which driver made up the most places in the 2024 Spanish Grand Prix?,grid_gains,answer,,,Which driver made up the most places in the 2024 Spanish Grand Prix?
+Q24,Who gained the most places in the 2019 Brazilian Grand Prix?,grid_gains,answer,,,Who gained the most places in the 2019 Brazilian Grand Prix?
+Q25,Find the fastest pit stop at the 2024 Bahrain Grand Prix.,fastest_pit_stop,answer,,,Find the fastest pit stop at the 2024 Bahrain Grand Prix.
+Q26,What was the shortest pit stop at the 2021 Portuguese Grand Prix?,fastest_pit_stop,answer,,,What was the shortest pit stop at the 2021 Portuguese Grand Prix?
+Q27,Who made the quickest pit stop at the 2022 Hungarian Grand Prix?,fastest_pit_stop,answer,,,Who made the quickest pit stop at the 2022 Hungarian Grand Prix?
+Q28,How many points did Schumacher have in 2004?,driver_season_points,clarify,,,
+Q29,Michael Schumacher,driver_season_points,answer,How many points did Schumacher have in 2004?,,How many points did Michael Schumacher have in 2004?
+Q30,And in 2006?,driver_season_points,answer,How many points did Michael Schumacher have in 2004?,,How many points did Michael Schumacher have in 2006?
+Q31,What about McLaren?,constructor_podiums,answer,Count all Williams podium finishes in 2014.,,How many podiums did McLaren have in 2014?
+Q32,How much does George Russell earn?,out_of_scope,refuse,,,
+Q33,Who finished on the podium at the 2020 Monaco Grand Prix?,race_podium,empty,,,Who finished on the podium at the 2020 Monaco Grand Prix?
+Q34,And in 2008?,driver_season_points,answer,How many points did Lewis Hamilton have in 2007?,What is the weather in Cairo?,How many points did Lewis Hamilton have in 2008?

@@ -1,0 +1,165 @@
+id,intent,question,style,model,source,answer,error,latency_seconds,input_tokens,output_tokens,evidence,rater1_fluency,rater2_fluency,rater1_causal,rater2_causal,correct,faithful,refusal_correct,explanation_fidelity,notes
+R04,driver_season_points,Show Felipe Massa’s total points and victories in 2008.,Zero-shot,openai/gpt-oss-20b,LLM,"**Felipe Massa – 2008 (Grand Prix results only, excluding sprints)**  
+- Total points: **97.0**  
+- Victories: **6**",,0.786,226,132,"{""question"": ""Show Felipe Massa’s total points and victories in 2008."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2008, ""driver"": {""id"": 13, ""name"": ""Felipe Massa""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Felipe Massa"", ""gp_points"": 97.0, ""wins"": 6}]}",,,,,,,,,
+R04,driver_season_points,Show Felipe Massa’s total points and victories in 2008.,Zero-shot,openai/gpt-oss-120b,LLM,"**2008 (Grand Prix results only, excluding sprints)**  
+- Driver: Felipe Massa  
+- Total points: **97.0**  
+- Victories: **6**",,1.025,226,213,"{""question"": ""Show Felipe Massa’s total points and victories in 2008."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2008, ""driver"": {""id"": 13, ""name"": ""Felipe Massa""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Felipe Massa"", ""gp_points"": 97.0, ""wins"": 6}]}",,,,,,,,,
+R04,driver_season_points,Show Felipe Massa’s total points and victories in 2008.,Zero-shot,qwen/qwen3.8-27b,LLM,"In the 2008 Grand Prix season, Felipe Massa scored a total of 97.0 points and recorded 6 victories.",,0.905,174,30,"{""question"": ""Show Felipe Massa’s total points and victories in 2008."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2008, ""driver"": {""id"": 13, ""name"": ""Felipe Massa""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Felipe Massa"", ""gp_points"": 97.0, ""wins"": 6}]}",,,,,,,,,
+R08,driver_season_podiums,What was Sergio Pérez’s podium count in 2021?,Zero-shot,openai/gpt-oss-20b,LLM,"Sergio Pérez achieved **5 podiums** in the 2021 season, counting distinct Grand Prix races where he finished classified in P1, P2 or P3.",,0.76,232,169,"{""question"": ""What was Sergio Pérez’s podium count in 2021?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2021, ""driver"": {""id"": 815, ""name"": ""Sergio Pérez""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Sergio Pérez"", ""podiums"": 5}]}",,,,,,,,,
+R08,driver_season_podiums,What was Sergio Pérez’s podium count in 2021?,Zero-shot,openai/gpt-oss-120b,LLM,"Sergio Pérez recorded **5 podiums** in 2021.  
+**Scope:** Distinct Grand Prix races with a classified finish of P1, P2 or P3.",,0.795,232,198,"{""question"": ""What was Sergio Pérez’s podium count in 2021?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2021, ""driver"": {""id"": 815, ""name"": ""Sergio Pérez""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Sergio Pérez"", ""podiums"": 5}]}",,,,,,,,,
+R08,driver_season_podiums,What was Sergio Pérez’s podium count in 2021?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, Sergio Pérez’s podium count in 2021 was **5**. This figure represents distinct Grand Prix races where he achieved a classified finish of P1, P2, or P3.",,2.556,180,46,"{""question"": ""What was Sergio Pérez’s podium count in 2021?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2021, ""driver"": {""id"": 815, ""name"": ""Sergio Pérez""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Sergio Pérez"", ""podiums"": 5}]}",,,,,,,,,
+R12,constructor_podiums,How many podiums did the Renault constructor collect in 2006?,Zero-shot,openai/gpt-oss-20b,LLM,"In 2006, the Renault constructor achieved **19 podium finishes** (counting both team cars when each finished on the podium).",,0.653,227,81,"{""question"": ""How many podiums did the Renault constructor collect in 2006?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2006, ""team"": {""id"": 4, ""name"": ""Renault""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Renault"", ""podium_finishes"": 19}]}",,,,,,,,,
+R12,constructor_podiums,How many podiums did the Renault constructor collect in 2006?,Zero-shot,openai/gpt-oss-120b,LLM,"Renault collected **19 podiums** in 2006.  
+
+*Scope: Grand Prix podium result entries, counting both team cars when both finish on the podium.*",,0.854,227,143,"{""question"": ""How many podiums did the Renault constructor collect in 2006?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2006, ""team"": {""id"": 4, ""name"": ""Renault""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Renault"", ""podium_finishes"": 19}]}",,,,,,,,,
+R12,constructor_podiums,How many podiums did the Renault constructor collect in 2006?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, the Renault constructor collected **19** podiums in 2006.
+
+**Scope:** Grand Prix podium result entries, counting both team cars when both finish on the podium.",,0.53,176,45,"{""question"": ""How many podiums did the Renault constructor collect in 2006?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2006, ""team"": {""id"": 4, ""name"": ""Renault""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Renault"", ""podium_finishes"": 19}]}",,,,,,,,,
+R16,primary_team_changes,Who switched teams between 2009 and 2010?,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope of the analysis**  
+- Only drivers who had results in both 2009 and 2010 are considered.  
+- The “primary constructor” for each season is the one with the most entries; ties are broken by the lower constructor ID.  
+- A constructor that has been renamed and receives a new ID is treated as a change.
+
+**Drivers who switched teams between 2009 and 2010**  
+
+| Driver | 2009 team (primary) | 2010 team (primary) |
+|--------|---------------------|---------------------|
+| Fernando Alonso | Renault | Ferrari |
+| Rubens Barrichello | Brawn | Williams |
+| Jenson Button | Brawn | McLaren |
+| Timo Glock | Toyota | Virgin |
+| Nick Heidfeld | BMW Sauber | Sauber |
+| Kamui Kobayashi | Toyota | Sauber |
+| Heikki Kovalainen | McLaren | Lotus |
+| Robert Kubica | BMW Sauber | Renault |
+| Nico Rosberg | Williams | Mercedes |
+| Jarno Trulli | Toyota | Lotus |
+
+The supplied evidence covers all 10 drivers who met the criteria, so no further information is required.",,1.151,497,505,"{""question"": ""Who switched teams between 2009 and 2010?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2009, ""end"": 2010}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2009, ""to_year"": 2010, ""drivers_compared"": 18, ""changed_count"": 10, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Ferrari"", ""previous_team"": ""Renault""}, {""driver"": ""Rubens Barrichello"", ""new_team"": ""Williams"", ""previous_team"": ""Brawn""}, {""driver"": ""Jenson Button"", ""new_team"": ""McLaren"", ""previous_team"": ""Brawn""}, {""driver"": ""Timo Glock"", ""new_team"": ""Virgin"", ""previous_team"": ""Toyota""}, {""driver"": ""Nick Heidfeld"", ""new_team"": ""Sauber"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Kamui Kobayashi"", ""new_team"": ""Sauber"", ""previous_team"": ""Toyota""}, {""driver"": ""Heikki Kovalainen"", ""new_team"": ""Lotus"", ""previous_team"": ""McLaren""}, {""driver"": ""Robert Kubica"", ""new_team"": ""Renault"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Nico Rosberg"", ""new_team"": ""Mercedes"", ""previous_team"": ""Williams""}, {""driver"": ""Jarno Trulli"", ""new_team"": ""Lotus"", ""previous_team"": ""Toyota""}]}]}",,,,,,,,,
+R16,primary_team_changes,Who switched teams between 2009 and 2010?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope** – Drivers who have results in both the 2009 and 2010 seasons, where the primary constructor (the one with the most entries for that season) changes. A renamed constructor that receives a new ID is treated as a change.
+
+**Drivers who switched teams between 2009 → 2010**
+
+| Driver | 2009 team (previous) | 2010 team (new) |
+|--------|----------------------|-----------------|
+| Fernando Alonso | Renault | Ferrari |
+| Rubens Barrichello | Brawn | Williams |
+| Jenson Button | Brawn | McLaren |
+| Timo Glock | Toyota | Virgin |
+| Nick Heidfeld | BMW Sauber | Sauber |
+| Kamui Kobayashi | Toyota | Sauber |
+| Heikki Kovalainen | McLaren | Lotus |
+| Robert Kubica | BMW Sauber | Renault |
+| Nico Rosberg | Williams | Mercedes |
+| Jarno Trulli | Toyota | Lotus |
+
+*All ten drivers listed above are identified in the provided evidence as having changed their primary team between the 2009 and 2010 seasons.*",,1.433,497,359,"{""question"": ""Who switched teams between 2009 and 2010?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2009, ""end"": 2010}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2009, ""to_year"": 2010, ""drivers_compared"": 18, ""changed_count"": 10, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Ferrari"", ""previous_team"": ""Renault""}, {""driver"": ""Rubens Barrichello"", ""new_team"": ""Williams"", ""previous_team"": ""Brawn""}, {""driver"": ""Jenson Button"", ""new_team"": ""McLaren"", ""previous_team"": ""Brawn""}, {""driver"": ""Timo Glock"", ""new_team"": ""Virgin"", ""previous_team"": ""Toyota""}, {""driver"": ""Nick Heidfeld"", ""new_team"": ""Sauber"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Kamui Kobayashi"", ""new_team"": ""Sauber"", ""previous_team"": ""Toyota""}, {""driver"": ""Heikki Kovalainen"", ""new_team"": ""Lotus"", ""previous_team"": ""McLaren""}, {""driver"": ""Robert Kubica"", ""new_team"": ""Renault"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Nico Rosberg"", ""new_team"": ""Mercedes"", ""previous_team"": ""Williams""}, {""driver"": ""Jarno Trulli"", ""new_team"": ""Lotus"", ""previous_team"": ""Toyota""}]}]}",,,,,,,,,
+R16,primary_team_changes,Who switched teams between 2009 and 2010?,Zero-shot,qwen/qwen3.8-27b,LLM,"Ten drivers switched primary teams between the 2009 and 2010 F1 seasons. The identified team changes are:
+
+*   **Fernando Alonso**: Moved from Renault to Ferrari
+*   **Rubens Barrichello**: Moved from Brawn to Williams
+*   **Jenson Button**: Moved from Brawn to McLaren
+*   **Timo Glock**: Moved from Toyota to Virgin
+*   **Nick Heidfeld**: Moved from BMW Sauber to Sauber
+*   **Kamui Kobayashi**: Moved from Toyota to Sauber
+*   **Heikki Kovalainen**: Moved from McLaren to Lotus
+*   **Robert Kubica**: Moved from BMW Sauber to Renault
+*   **Nico Rosberg**: Moved from Williams to Mercedes
+*   **Jarno Trulli**: Moved from Toyota to Lotus
+
+These 10 drivers were part of a cohort of 18 drivers who had results in both the 2009 and 2010 seasons. Note that while ""BMW Sauber"" is a different legal entity name than ""Sauber,"" it is treated here as a team change per the data provided in the `changes` list.",,1.517,459,249,"{""question"": ""Who switched teams between 2009 and 2010?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2009, ""end"": 2010}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2009, ""to_year"": 2010, ""drivers_compared"": 18, ""changed_count"": 10, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Ferrari"", ""previous_team"": ""Renault""}, {""driver"": ""Rubens Barrichello"", ""new_team"": ""Williams"", ""previous_team"": ""Brawn""}, {""driver"": ""Jenson Button"", ""new_team"": ""McLaren"", ""previous_team"": ""Brawn""}, {""driver"": ""Timo Glock"", ""new_team"": ""Virgin"", ""previous_team"": ""Toyota""}, {""driver"": ""Nick Heidfeld"", ""new_team"": ""Sauber"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Kamui Kobayashi"", ""new_team"": ""Sauber"", ""previous_team"": ""Toyota""}, {""driver"": ""Heikki Kovalainen"", ""new_team"": ""Lotus"", ""previous_team"": ""McLaren""}, {""driver"": ""Robert Kubica"", ""new_team"": ""Renault"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Nico Rosberg"", ""new_team"": ""Mercedes"", ""previous_team"": ""Williams""}, {""driver"": ""Jarno Trulli"", ""new_team"": ""Lotus"", ""previous_team"": ""Toyota""}]}]}",,,,,,,,,
+R20,teammate_head_to_head,"Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?",Zero-shot,openai/gpt-oss-20b,LLM,"**Answer:**
+
+According to the evidence for shared Grand Prix races at Red Bull, **Max Verstappen finished ahead more often** than Daniel Ricciardo.
+
+**Details (scope: Shared GP races for this constructor across seasons – lower positionOrder finishes ahead; shared drives use each driver's best order per race):**
+
+| Driver | Ahead of the other | Count |
+|--------|--------------------|-------|
+| Daniel Ricciardo | Max Verstappen | 24 |
+| Max Verstappen | Daniel Ricciardo | 34 |
+| Ties | – | 0 |
+
+With 34 races where Verstappen was ahead compared to 24 for Ricciardo, Verstappen leads in head‑to‑head finishes for Red Bull.",,0.859,311,258,"{""question"": ""Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 817, ""name"": ""Daniel Ricciardo""}, ""second"": {""id"": 830, ""name"": ""Max Verstappen""}, ""team"": {""id"": 9, ""name"": ""Red Bull""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Daniel Ricciardo"", ""driver_b"": ""Max Verstappen"", ""team"": ""Red Bull"", ""shared_races"": 58, ""a_ahead"": 24, ""b_ahead"": 34, ""ties"": 0}]}",,,,,,,,,
+R20,teammate_head_to_head,"Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?",Zero-shot,openai/gpt-oss-120b,LLM,"**Answer:** Max Verstappen finished ahead more often than Daniel Ricciardo.
+
+**Evidence:**  
+- Scope: *Shared GP races for Red Bull across seasons (lower positionOrder = ahead; each driver’s best order per race is used).*  
+- Shared races: 58  
+- Daniel Ricciardo ahead: 24  
+- Max Verstappen ahead: 34  
+- Ties: 0  
+
+Since Max Verstappen was ahead in 34 of the 58 shared races compared with Ricciardo’s 24, Max leads the head‑to‑head record.",,0.899,311,224,"{""question"": ""Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 817, ""name"": ""Daniel Ricciardo""}, ""second"": {""id"": 830, ""name"": ""Max Verstappen""}, ""team"": {""id"": 9, ""name"": ""Red Bull""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Daniel Ricciardo"", ""driver_b"": ""Max Verstappen"", ""team"": ""Red Bull"", ""shared_races"": 58, ""a_ahead"": 24, ""b_ahead"": 34, ""ties"": 0}]}",,,,,,,,,
+R20,teammate_head_to_head,"Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?",Zero-shot,qwen/qwen3.8-27b,LLM,"In their 58 shared races at Red Bull, Max Verstappen finished ahead of Daniel Ricciardo more often: Verstappen led in 34 races, while Ricciardo led in 24, with no ties.",,0.746,260,46,"{""question"": ""Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 817, ""name"": ""Daniel Ricciardo""}, ""second"": {""id"": 830, ""name"": ""Max Verstappen""}, ""team"": {""id"": 9, ""name"": ""Red Bull""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Daniel Ricciardo"", ""driver_b"": ""Max Verstappen"", ""team"": ""Red Bull"", ""shared_races"": 58, ""a_ahead"": 24, ""b_ahead"": 34, ""ties"": 0}]}",,,,,,,,,
+R24,race_podium,Who shared the podium at the 2015 Singapore Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Official Grand Prix podium positions for the 2015 Singapore Grand Prix**
+
+- Sebastian Vettel  
+- Daniel Ricciardo  
+- Kimi Räikkönen  
+
+These three drivers shared the podium at the 2015 Singapore Grand Prix.",,0.934,410,165,"{""question"": ""Who shared the podium at the 2015 Singapore Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2015, ""race"": {""id"": ""Singapore Grand Prix"", ""name"": ""Singapore Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22776, ""position"": 1, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22777, ""position"": 2, ""driver_id"": 817, ""driver"": ""Daniel Ricciardo"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22778, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R24,race_podium,Who shared the podium at the 2015 Singapore Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Official Grand Prix podium positions.
+
+**Podium finishers – 2015 Singapore Grand Prix**
+- 1st place: **Sebastian Vettel** (driver_id 20)  
+- 2nd place: **Daniel Ricciardo** (driver_id 817)  
+- 3rd place: **Kimi Räikkönen** (driver_id 8)",,0.918,410,152,"{""question"": ""Who shared the podium at the 2015 Singapore Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2015, ""race"": {""id"": ""Singapore Grand Prix"", ""name"": ""Singapore Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22776, ""position"": 1, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22777, ""position"": 2, ""driver_id"": 817, ""driver"": ""Daniel Ricciardo"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22778, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R24,race_podium,Who shared the podium at the 2015 Singapore Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the official Grand Prix podium position data provided, the drivers who shared the podium at the **2015 Singapore Grand Prix** were:
+
+1.  **Sebastian Vettel** (Position 1)
+2.  **Daniel Ricciardo** (Position 2)
+3.  **Kimi Räikkönen** (Position 3)",,0.657,382,76,"{""question"": ""Who shared the podium at the 2015 Singapore Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2015, ""race"": {""id"": ""Singapore Grand Prix"", ""name"": ""Singapore Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22776, ""position"": 1, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22777, ""position"": 2, ""driver_id"": 817, ""driver"": ""Daniel Ricciardo"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22778, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R28,circuit_races,Which races were held at Spa between 2016 and 2019?,Zero-shot,openai/gpt-oss-20b,LLM,"The Grand Prix events held at the Circuit de Spa‑Francorchamps between 2016 and 2019 are:
+
+| Year | Race name          | Round |
+|------|---------------------|-------|
+| 2016 | Belgian Grand Prix | 13 |
+| 2017 | Belgian Grand Prix | 12 |
+| 2018 | Belgian Grand Prix | 13 |
+| 2019 | Belgian Grand Prix | 13 |
+
+These are all the races at Spa in the inclusive period 2016‑2019, as indicated by the supplied evidence.",,0.846,312,243,"{""question"": ""Which races were held at Spa between 2016 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2016, ""end"": 2019, ""circuit"": {""id"": 13, ""name"": ""Circuit de Spa-Francorchamps""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Belgian Grand Prix"", ""year"": 2016, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2017, ""round"": 12}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2018, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2019, ""round"": 13}]}",,,,,,,,,
+R28,circuit_races,Which races were held at Spa between 2016 and 2019?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix events held at the Circuit de Spa‑Francorchamps over the inclusive period 2016 – 2019.
+
+**Races held at Spa (2016‑2019):**
+
+- 2016 – Belgian Grand Prix (Round 13)  
+- 2017 – Belgian Grand Prix (Round 12)  
+- 2018 – Belgian Grand Prix (Round 13)  
+- 2019 – Belgian Grand Prix (Round 13)",,1.983,312,256,"{""question"": ""Which races were held at Spa between 2016 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2016, ""end"": 2019, ""circuit"": {""id"": 13, ""name"": ""Circuit de Spa-Francorchamps""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Belgian Grand Prix"", ""year"": 2016, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2017, ""round"": 12}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2018, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2019, ""round"": 13}]}",,,,,,,,,
+R28,circuit_races,Which races were held at Spa between 2016 and 2019?,Zero-shot,qwen/qwen3.8-27b,LLM,"The Belgian Grand Prix was held at the Circuit de Spa-Francorchamps each year from 2016 to 2019. Specifically:
+
+*   **2016:** Belgian Grand Prix (Round 13)
+*   **2017:** Belgian Grand Prix (Round 12)
+*   **2018:** Belgian Grand Prix (Round 13)
+*   **2019:** Belgian Grand Prix (Round 13)",,1.452,278,105,"{""question"": ""Which races were held at Spa between 2016 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2016, ""end"": 2019, ""circuit"": {""id"": 13, ""name"": ""Circuit de Spa-Francorchamps""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Belgian Grand Prix"", ""year"": 2016, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2017, ""round"": 12}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2018, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2019, ""round"": 13}]}",,,,,,,,,
+R32,grid_gains,Which driver climbed the most positions at the 2021 French Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Answer:**  
+Lance Stroll climbed the most positions at the 2021 French Grand Prix, gaining 9 places (from grid 19 to finish 10).
+
+**Scope:**  
+Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders.",,0.85,245,213,"{""question"": ""Which driver climbed the most positions at the 2021 French Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Lance Stroll"", ""grid"": 19, ""finish"": 10, ""places_gained"": 9}]}",,,,,,,,,
+R32,grid_gains,Which driver climbed the most positions at the 2021 French Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Answer (grid gains – Starting grid → official classified finish, excluding grid‑zero and unclassified results, ties counted):**  
+- **Lance Stroll** climbed the most positions, gaining **9 places** (from 19th on the grid to 10th in the classified finish).  
+
+*Based on the supplied evidence, Lance Stroll is the sole driver listed and therefore holds the top gain.*",,1.299,245,277,"{""question"": ""Which driver climbed the most positions at the 2021 French Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Lance Stroll"", ""grid"": 19, ""finish"": 10, ""places_gained"": 9}]}",,,,,,,,,
+R32,grid_gains,Which driver climbed the most positions at the 2021 French Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence for the 2021 French Grand Prix, **Lance Stroll** climbed the most positions.
+
+According to the provided data, Stroll started on grid position 19 and finished in 10th place, resulting in a gain of **9** places. No other drivers are included in the provided results, so based strictly on the supplied rows, Stroll is the leader in grid gains.",,0.641,195,90,"{""question"": ""Which driver climbed the most positions at the 2021 French Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Lance Stroll"", ""grid"": 19, ""finish"": 10, ""places_gained"": 9}]}",,,,,,,,,
+R36,fastest_pit_stop,Show the fastest pit stop at the 2016 Japanese Grand Prix.,Zero-shot,openai/gpt-oss-20b,LLM,"**Fastest pit stop – 2016 Japanese Grand Prix**  
+| Driver | Lap | Stop # | Duration (ms) | Duration (s) |
+|--------|-----|--------|----------------|--------------|
+| Felipe Massa | 24 | 1 | 22 463 | 22.463 s |
+
+*Explanation*: The supplied dataset records a single pit‑stop entry for the 2016 Japanese Grand Prix, and its duration of 22.463 seconds is the shortest positive recorded pit‑stop time in the data. No ties or additional stops are present in the evidence.",,0.749,253,248,"{""question"": ""Show the fastest pit stop at the 2016 Japanese Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2016, ""race"": {""id"": ""Japanese Grand Prix"", ""name"": ""Japanese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Felipe Massa"", ""lap"": 24, ""stop_number"": 1, ""milliseconds"": 22463, ""seconds"": 22.463}]}",,,,,,,,,
+R36,fastest_pit_stop,Show the fastest pit stop at the 2016 Japanese Grand Prix.,Zero-shot,openai/gpt-oss-120b,LLM,"**Fastest pit stop – 2016 Japanese Grand Prix**  
+- **Driver:** Felipe Massa  
+- **Lap:** 24  
+- **Stop number:** 1  
+- **Duration:** 22.463 seconds (22 463 ms)  
+
+*The dataset provides only this pit‑stop record for the 2016 Japanese Grand Prix; therefore it is the fastest (and sole) recorded pit stop in the available evidence.*",,1.287,253,236,"{""question"": ""Show the fastest pit stop at the 2016 Japanese Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2016, ""race"": {""id"": ""Japanese Grand Prix"", ""name"": ""Japanese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Felipe Massa"", ""lap"": 24, ""stop_number"": 1, ""milliseconds"": 22463, ""seconds"": 22.463}]}",,,,,,,,,
+R36,fastest_pit_stop,Show the fastest pit stop at the 2016 Japanese Grand Prix.,Zero-shot,qwen/qwen3.8-27b,LLM,"At the 2016 Japanese Grand Prix, the fastest pit stop was recorded by Felipe Massa on Lap 24 (his 1st stop). The duration was 22.463 seconds (22,463 ms).",,0.589,209,53,"{""question"": ""Show the fastest pit stop at the 2016 Japanese Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2016, ""race"": {""id"": ""Japanese Grand Prix"", ""name"": ""Japanese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Felipe Massa"", ""lap"": 24, ""stop_number"": 1, ""milliseconds"": 22463, ""seconds"": 22.463}]}",,,,,,,,,

@@ -1,0 +1,1143 @@
+id,intent,question,style,model,source,answer,error,latency_seconds,input_tokens,output_tokens,evidence,rater1_fluency,rater2_fluency,rater1_causal,rater2_causal,correct,faithful,refusal_correct,explanation_fidelity,notes
+R01,driver_season_points,What was Button’s Grand Prix points tally for 2009?,Zero-shot,openai/gpt-oss-20b,LLM,"Jenson Button scored **95 points** in the 2009 season.  
+*Scope: Grand Prix results only, excluding sprints.*",,0.932,226,203,"{""question"": ""What was Button’s Grand Prix points tally for 2009?"", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2009, ""driver"": {""id"": 18, ""name"": ""Jenson Button""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Jenson Button"", ""gp_points"": 95.0, ""wins"": 6}]}",,,,,,,,,
+R01,driver_season_points,What was Button’s Grand Prix points tally for 2009?,Zero-shot,openai/gpt-oss-120b,LLM,"**Driver:** Jenson Button  
+**Season:** 2009  
+**Scope:** Grand Prix results only (sprint races excluded)  
+
+**Grand Prix points tally:** **95.0 points**  
+
+*Evidence:* The supplied results show “gp_points: 95.0” for Jenson Button in 2009. This directly answers the question.",,1.523,226,187,"{""question"": ""What was Button’s Grand Prix points tally for 2009?"", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2009, ""driver"": {""id"": 18, ""name"": ""Jenson Button""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Jenson Button"", ""gp_points"": 95.0, ""wins"": 6}]}",,,,,,,,,
+R01,driver_season_points,What was Button’s Grand Prix points tally for 2009?,Zero-shot,qwen/qwen3.8-27b,LLM,"In the 2009 season, Jenson Button scored a total of 95.0 Grand Prix points, which included 6 wins.",,0.567,174,32,"{""question"": ""What was Button’s Grand Prix points tally for 2009?"", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2009, ""driver"": {""id"": 18, ""name"": ""Jenson Button""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Jenson Button"", ""gp_points"": 95.0, ""wins"": 6}]}",,,,,,,,,
+R02,driver_season_points,Give the scoring total for George Russell across 2023.,Zero-shot,openai/gpt-oss-20b,LLM,"George Russell scored **157 points** in the 2023 season – *Grand Prix results only, excluding sprints.*",,0.802,223,143,"{""question"": ""Give the scoring total for George Russell across 2023."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2023, ""driver"": {""id"": 847, ""name"": ""George Russell""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""George Russell"", ""gp_points"": 157.0, ""wins"": 0}]}",,,,,,,,,
+R02,driver_season_points,Give the scoring total for George Russell across 2023.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix results only, excluding sprints.  
+
+**Result:** George Russell – 157.0 points.",,1.216,223,141,"{""question"": ""Give the scoring total for George Russell across 2023."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2023, ""driver"": {""id"": 847, ""name"": ""George Russell""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""George Russell"", ""gp_points"": 157.0, ""wins"": 0}]}",,,,,,,,,
+R02,driver_season_points,Give the scoring total for George Russell across 2023.,Zero-shot,qwen/qwen3.8-27b,LLM,George Russell scored a total of 157.0 points in Grand Prix racing during the 2023 season. This total reflects Grand Prix results only and excludes sprint points.,,0.743,173,39,"{""question"": ""Give the scoring total for George Russell across 2023."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2023, ""driver"": {""id"": 847, ""name"": ""George Russell""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""George Russell"", ""gp_points"": 157.0, ""wins"": 0}]}",,,,,,,,,
+R03,driver_season_points,How many wins and points did Fernando Alonso collect in 2006?,Zero-shot,openai/gpt-oss-20b,LLM,"Fernando Alonso collected **7 wins** and **134 points** in the 2006 season (Grand Prix results only, sprints excluded).",,0.801,225,169,"{""question"": ""How many wins and points did Fernando Alonso collect in 2006?"", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2006, ""driver"": {""id"": 4, ""name"": ""Fernando Alonso""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Fernando Alonso"", ""gp_points"": 134.0, ""wins"": 7}]}",,,,,,,,,
+R03,driver_season_points,How many wins and points did Fernando Alonso collect in 2006?,Zero-shot,openai/gpt-oss-120b,LLM,"**2006 Grand Prix season (sprint races excluded):**  
+- **Wins:** 7  
+- **Points:** 134.0  
+
+The evidence provided includes the total Grand Prix points (gp_points) and win count for Fernando Alonso in 2006, matching the requested scope.",,0.801,225,154,"{""question"": ""How many wins and points did Fernando Alonso collect in 2006?"", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2006, ""driver"": {""id"": 4, ""name"": ""Fernando Alonso""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Fernando Alonso"", ""gp_points"": 134.0, ""wins"": 7}]}",,,,,,,,,
+R03,driver_season_points,How many wins and points did Fernando Alonso collect in 2006?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, Fernando Alonso collected **7 wins** and **134 points** in the 2006 season. This result covers Grand Prix races only, excluding sprints.",,0.797,175,42,"{""question"": ""How many wins and points did Fernando Alonso collect in 2006?"", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2006, ""driver"": {""id"": 4, ""name"": ""Fernando Alonso""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Fernando Alonso"", ""gp_points"": 134.0, ""wins"": 7}]}",,,,,,,,,
+R04,driver_season_points,Show Felipe Massa’s total points and victories in 2008.,Zero-shot,openai/gpt-oss-20b,LLM,"**Felipe Massa – 2008 Season (Grand Prix results only, excluding sprints)**  
+- Total points: **97.0**  
+- Victories: **6**",,0.786,226,146,"{""question"": ""Show Felipe Massa’s total points and victories in 2008."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2008, ""driver"": {""id"": 13, ""name"": ""Felipe Massa""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Felipe Massa"", ""gp_points"": 97.0, ""wins"": 6}]}",,,,,,,,,
+R04,driver_season_points,Show Felipe Massa’s total points and victories in 2008.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix results only (sprint races excluded).
+
+**Felipe Massa – 2008**
+- Total points: **97.0**
+- Victories: **6** (wins)  
+
+*Evidence:* The provided result entry lists Felipe Massa with 97.0 GP points and 6 wins for 2008.",,1.012,226,158,"{""question"": ""Show Felipe Massa’s total points and victories in 2008."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2008, ""driver"": {""id"": 13, ""name"": ""Felipe Massa""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Felipe Massa"", ""gp_points"": 97.0, ""wins"": 6}]}",,,,,,,,,
+R04,driver_season_points,Show Felipe Massa’s total points and victories in 2008.,Zero-shot,qwen/qwen3.8-27b,LLM,"In the 2008 F1 season, Felipe Massa earned a total of 97.0 points and achieved 6 wins, based on Grand Prix results only (excluding sprints).",,0.676,174,41,"{""question"": ""Show Felipe Massa’s total points and victories in 2008."", ""intent"": ""driver_season_points"", ""entities"": {""intent"": ""driver_season_points"", ""year"": 2008, ""driver"": {""id"": 13, ""name"": ""Felipe Massa""}}, ""scope"": ""Grand Prix results only, excluding sprints."", ""results"": [{""driver"": ""Felipe Massa"", ""gp_points"": 97.0, ""wins"": 6}]}",,,,,,,,,
+R05,driver_season_podiums,How many times did Fernando Alonso finish in the top three over the 2012 season?,Zero-shot,openai/gpt-oss-20b,LLM,"Fernando Alonso finished in the top three **13** times during the 2012 season, counted across distinct Grand Prix races where he achieved a classified finish of P1, P2 or P3.",,0.831,234,216,"{""question"": ""How many times did Fernando Alonso finish in the top three over the 2012 season?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2012, ""driver"": {""id"": 4, ""name"": ""Fernando Alonso""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Fernando Alonso"", ""podiums"": 13}]}",,,,,,,,,
+R05,driver_season_podiums,How many times did Fernando Alonso finish in the top three over the 2012 season?,Zero-shot,openai/gpt-oss-120b,LLM,"Fernando Alonso finished in the top three **13 times** over the 2012 season.  
+
+**Scope:** Distinct Grand Prix races with a classified finish of P1, P2 or P3.   (Evidence: results show “podiums: 13” for Fernando Alonso.)",,0.889,234,191,"{""question"": ""How many times did Fernando Alonso finish in the top three over the 2012 season?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2012, ""driver"": {""id"": 4, ""name"": ""Fernando Alonso""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Fernando Alonso"", ""podiums"": 13}]}",,,,,,,,,
+R05,driver_season_podiums,How many times did Fernando Alonso finish in the top three over the 2012 season?,Zero-shot,qwen/qwen3.8-27b,LLM,"The provided evidence states that Fernando Alonso has ""13"" podiums recorded. This figure is not consistent with the 2012 season, as there were only 20 races that year and Alonso finished on the podium three times (Spain, Australia, and Silverstone). Therefore, the supplied data appears to represent a career total or an aggregated dataset rather than a single season, making it impossible to answer the specific 2012 question using only the supplied evidence.",,0.753,183,98,"{""question"": ""How many times did Fernando Alonso finish in the top three over the 2012 season?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2012, ""driver"": {""id"": 4, ""name"": ""Fernando Alonso""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Fernando Alonso"", ""podiums"": 13}]}",,,,,,,,,
+R06,driver_season_podiums,Give the number of podiums for George Russell in 2022.,Zero-shot,openai/gpt-oss-20b,LLM,"George Russell finished on the podium 8 times in 2022, counted across distinct Grand Prix races where he achieved a classified finish of P1, P2 or P3.",,0.782,230,149,"{""question"": ""Give the number of podiums for George Russell in 2022."", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2022, ""driver"": {""id"": 847, ""name"": ""George Russell""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""George Russell"", ""podiums"": 8}]}",,,,,,,,,
+R06,driver_season_podiums,Give the number of podiums for George Russell in 2022.,Zero-shot,openai/gpt-oss-120b,LLM,"**George Russell – 2022 season**
+
+- **Podiums:** 8  
+
+**Scope:** Distinct Grand Prix races with a classified finish of P1, P2 or P3.  
+
+The evidence provides the exact podium count, so no further information is needed.",,0.846,230,181,"{""question"": ""Give the number of podiums for George Russell in 2022."", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2022, ""driver"": {""id"": 847, ""name"": ""George Russell""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""George Russell"", ""podiums"": 8}]}",,,,,,,,,
+R06,driver_season_podiums,Give the number of podiums for George Russell in 2022.,Zero-shot,qwen/qwen3.8-27b,LLM,"According to the supplied data, George Russell recorded **8** podiums in the 2022 season. This scope includes distinct Grand Prix races with a classified finish of P1, P2, or P3.",,0.579,178,46,"{""question"": ""Give the number of podiums for George Russell in 2022."", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2022, ""driver"": {""id"": 847, ""name"": ""George Russell""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""George Russell"", ""podiums"": 8}]}",,,,,,,,,
+R07,driver_season_podiums,Count Oscar Piastri’s podium finishes for 2024.,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope:** Distinct Grand Prix races with a classified finish of P1, P2, or P3.  
+**Answer:** Oscar Piastri achieved **8 podium finishes** in the 2024 season.",,0.731,233,260,"{""question"": ""Count Oscar Piastri’s podium finishes for 2024."", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2024, ""driver"": {""id"": 857, ""name"": ""Oscar Piastri""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Oscar Piastri"", ""podiums"": 8}]}",,,,,,,,,
+R07,driver_season_podiums,Count Oscar Piastri’s podium finishes for 2024.,Zero-shot,openai/gpt-oss-120b,LLM,"**Answer (2024 season):** 8 podium finishes.
+
+**Scope:** Distinct Grand Prix races where Oscar Piastri finished classified in P1, P2 or P3.",,0.992,233,140,"{""question"": ""Count Oscar Piastri’s podium finishes for 2024."", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2024, ""driver"": {""id"": 857, ""name"": ""Oscar Piastri""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Oscar Piastri"", ""podiums"": 8}]}",,,,,,,,,
+R07,driver_season_podiums,Count Oscar Piastri’s podium finishes for 2024.,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the provided evidence, Oscar Piastri achieved 8 podium finishes in 2024.
+
+*   **Driver:** Oscar Piastri
+*   **Year:** 2024
+*   **Metric:** Podium finishes (P1, P2, or P3)
+*   **Count:** 8
+
+*(Note: This count is based strictly on the supplied data row `[{""driver"": ""Oscar Piastri"", ""podiums"": 8}]`. The phrase ""Count of... podiums"" in the source data refers to the number of distinct Grand Prix races where he finished in the top 3 positions.)*",,1.038,183,138,"{""question"": ""Count Oscar Piastri’s podium finishes for 2024."", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2024, ""driver"": {""id"": 857, ""name"": ""Oscar Piastri""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Oscar Piastri"", ""podiums"": 8}]}",,,,,,,,,
+R08,driver_season_podiums,What was Sergio Pérez’s podium count in 2021?,Zero-shot,openai/gpt-oss-20b,LLM,"Sergio Pérez had **5 podiums in 2021** (distinct Grand Prix races with a classified finish of P1, P2, or P3).",,0.841,232,187,"{""question"": ""What was Sergio Pérez’s podium count in 2021?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2021, ""driver"": {""id"": 815, ""name"": ""Sergio Pérez""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Sergio Pérez"", ""podiums"": 5}]}",,,,,,,,,
+R08,driver_season_podiums,What was Sergio Pérez’s podium count in 2021?,Zero-shot,openai/gpt-oss-120b,LLM,"Sergio Pérez achieved **5 podiums** in the 2021 season.  
+
+*Scope:* Distinct Grand Prix races with a classified finish of P1, P2 or P3.",,0.861,232,175,"{""question"": ""What was Sergio Pérez’s podium count in 2021?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2021, ""driver"": {""id"": 815, ""name"": ""Sergio Pérez""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Sergio Pérez"", ""podiums"": 5}]}",,,,,,,,,
+R08,driver_season_podiums,What was Sergio Pérez’s podium count in 2021?,Zero-shot,qwen/qwen3.8-27b,LLM,Sergio Pérez recorded 5 podiums in 2021.,,0.476,180,17,"{""question"": ""What was Sergio Pérez’s podium count in 2021?"", ""intent"": ""driver_season_podiums"", ""entities"": {""intent"": ""driver_season_podiums"", ""year"": 2021, ""driver"": {""id"": 815, ""name"": ""Sergio Pérez""}}, ""scope"": ""Distinct Grand Prix races with a classified finish of P1, P2 or P3."", ""results"": [{""driver"": ""Sergio Pérez"", ""podiums"": 5}]}",,,,,,,,,
+R09,constructor_podiums,Count all Williams podium finishes in 2014.,Zero-shot,openai/gpt-oss-20b,LLM,"Williams achieved **9 podium finishes** in 2014.  
+*Scope: Grand Prix podium result entries, counting both team cars when both finish on the podium.*",,0.843,221,152,"{""question"": ""Count all Williams podium finishes in 2014."", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2014, ""team"": {""id"": 3, ""name"": ""Williams""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Williams"", ""podium_finishes"": 9}]}",,,,,,,,,
+R09,constructor_podiums,Count all Williams podium finishes in 2014.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix podium result entries, counting both team cars when both finish on the podium.
+
+**Answer:** Williams achieved **9 podium finishes** in 2014.",,2.052,221,115,"{""question"": ""Count all Williams podium finishes in 2014."", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2014, ""team"": {""id"": 3, ""name"": ""Williams""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Williams"", ""podium_finishes"": 9}]}",,,,,,,,,
+R09,constructor_podiums,Count all Williams podium finishes in 2014.,Zero-shot,qwen/qwen3.8-27b,LLM,Williams recorded 9 podium finishes in 2014.,,0.507,169,14,"{""question"": ""Count all Williams podium finishes in 2014."", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2014, ""team"": {""id"": 3, ""name"": ""Williams""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Williams"", ""podium_finishes"": 9}]}",,,,,,,,,
+R10,constructor_podiums,How many times did a Mercedes car finish on the podium in 2016?,Zero-shot,openai/gpt-oss-20b,LLM,Mercedes finished on the podium **33 times** in 2016【results】.,,0.681,227,143,"{""question"": ""How many times did a Mercedes car finish on the podium in 2016?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2016, ""team"": {""id"": 131, ""name"": ""Mercedes""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Mercedes"", ""podium_finishes"": 33}]}",,,,,,,,,
+R10,constructor_podiums,How many times did a Mercedes car finish on the podium in 2016?,Zero-shot,openai/gpt-oss-120b,LLM,"**Answer:** A Mercedes‑badged car finished on the podium **33 times** in the 2016 season.
+
+**Scope applied:** Grand Prix podium result entries, counting each team car separately when both finish on the podium. The supplied evidence lists “Mercedes – podium_finishes: 33,” which directly satisfies the requested information.",,0.956,227,160,"{""question"": ""How many times did a Mercedes car finish on the podium in 2016?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2016, ""team"": {""id"": 131, ""name"": ""Mercedes""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Mercedes"", ""podium_finishes"": 33}]}",,,,,,,,,
+R10,constructor_podiums,How many times did a Mercedes car finish on the podium in 2016?,Zero-shot,qwen/qwen3.8-27b,LLM,"According to the supplied evidence, a Mercedes car finished on the podium **33** times in 2016.
+
+**Scope:** Grand Prix podium result entries for the year 2016, counting both team cars when both finish on the podium.",,0.579,180,55,"{""question"": ""How many times did a Mercedes car finish on the podium in 2016?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2016, ""team"": {""id"": 131, ""name"": ""Mercedes""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Mercedes"", ""podium_finishes"": 33}]}",,,,,,,,,
+R11,constructor_podiums,Give Aston Martin’s podium total in 2023.,Zero-shot,openai/gpt-oss-20b,LLM,"Aston Martin’s podium total in 2023: **8** — according to Grand Prix podium result entries, counting both team cars when both finish on the podium.",,1.038,226,189,"{""question"": ""Give Aston Martin’s podium total in 2023."", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2023, ""team"": {""id"": 117, ""name"": ""Aston Martin""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Aston Martin"", ""podium_finishes"": 8}]}",,,,,,,,,
+R11,constructor_podiums,Give Aston Martin’s podium total in 2023.,Zero-shot,openai/gpt-oss-120b,LLM,"**Aston Martin’s podium total in 2023:** 8 podium finishes.  
+
+*Scope:* Grand Prix podium result entries, counting both team cars when both finish on the podium.  
+
+*Evidence:* The supplied result entry lists “Aston Martin” with **podium_finishes = 8**.",,1.291,226,187,"{""question"": ""Give Aston Martin’s podium total in 2023."", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2023, ""team"": {""id"": 117, ""name"": ""Aston Martin""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Aston Martin"", ""podium_finishes"": 8}]}",,,,,,,,,
+R11,constructor_podiums,Give Aston Martin’s podium total in 2023.,Zero-shot,qwen/qwen3.8-27b,LLM,"In 2023, Aston Martin recorded a total of 8 podium finishes.",,2.754,176,19,"{""question"": ""Give Aston Martin’s podium total in 2023."", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2023, ""team"": {""id"": 117, ""name"": ""Aston Martin""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Aston Martin"", ""podium_finishes"": 8}]}",,,,,,,,,
+R12,constructor_podiums,How many podiums did the Renault constructor collect in 2006?,Zero-shot,openai/gpt-oss-20b,LLM,Renault collected **19 podiums** in 2006.,,0.605,227,106,"{""question"": ""How many podiums did the Renault constructor collect in 2006?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2006, ""team"": {""id"": 4, ""name"": ""Renault""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Renault"", ""podium_finishes"": 19}]}",,,,,,,,,
+R12,constructor_podiums,How many podiums did the Renault constructor collect in 2006?,Zero-shot,openai/gpt-oss-120b,LLM,"Renault collected **19 podiums** in 2006 【scope: Grand Prix podium result entries, counting both team cars when both finish on the podium】.",,0.952,227,136,"{""question"": ""How many podiums did the Renault constructor collect in 2006?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2006, ""team"": {""id"": 4, ""name"": ""Renault""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Renault"", ""podium_finishes"": 19}]}",,,,,,,,,
+R12,constructor_podiums,How many podiums did the Renault constructor collect in 2006?,Zero-shot,qwen/qwen3.8-27b,LLM,Renault collected 19 podiums in 2006.,,0.605,176,16,"{""question"": ""How many podiums did the Renault constructor collect in 2006?"", ""intent"": ""constructor_podiums"", ""entities"": {""intent"": ""constructor_podiums"", ""year"": 2006, ""team"": {""id"": 4, ""name"": ""Renault""}}, ""scope"": ""Grand Prix podium result entries, counting both team cars when both finish on the podium."", ""results"": [{""constructor"": ""Renault"", ""podium_finishes"": 19}]}",,,,,,,,,
+R13,primary_team_changes,Which drivers switched constructors from 2017 to 2018?,Zero-shot,openai/gpt-oss-20b,LLM,"**Drivers who switched constructors from 2017 to 2018**
+
+- **Carlos Sainz** – moved from Toro Rosso (2017) to Renault (2018)
+
+*(The supplied evidence lists only this driver as having changed primary constructor between the two seasons.)*",,1.457,281,186,"{""question"": ""Which drivers switched constructors from 2017 to 2018?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2017, ""end"": 2018}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2017, ""to_year"": 2018, ""drivers_compared"": 18, ""changed_count"": 1, ""changes"": [{""driver"": ""Carlos Sainz"", ""new_team"": ""Renault"", ""previous_team"": ""Toro Rosso""}]}]}",,,,,,,,,
+R13,primary_team_changes,Which drivers switched constructors from 2017 to 2018?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope** – Includes drivers who have race results in both the 2017 and 2018 seasons. The “primary” constructor for a driver in a given season is the one for which the driver has the most entries that season (ties broken by the lower constructor ID). A renamed constructor that receives a new ID is treated as a change.
+
+**Driver(s) who switched constructors from 2017 → 2018**
+
+| Driver        | 2017 primary team | 2018 primary team |
+|---------------|-------------------|-------------------|
+| Carlos Sainz  | Toro Rosso        | Renault           |
+
+*No other drivers changed their primary constructor between the two seasons according to the supplied evidence.*",,1.615,281,270,"{""question"": ""Which drivers switched constructors from 2017 to 2018?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2017, ""end"": 2018}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2017, ""to_year"": 2018, ""drivers_compared"": 18, ""changed_count"": 1, ""changes"": [{""driver"": ""Carlos Sainz"", ""new_team"": ""Renault"", ""previous_team"": ""Toro Rosso""}]}]}",,,,,,,,,
+R13,primary_team_changes,Which drivers switched constructors from 2017 to 2018?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, **Carlos Sainz** is the only driver recorded as switching constructors from 2017 to 2018.
+
+*   **Previous Team (2017):** Toro Rosso
+*   **New Team (2018):** Renault
+
+This result is based on a comparison of 18 drivers who had results in both the 2017 and 2018 seasons.",,3.378,238,93,"{""question"": ""Which drivers switched constructors from 2017 to 2018?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2017, ""end"": 2018}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2017, ""to_year"": 2018, ""drivers_compared"": 18, ""changed_count"": 1, ""changes"": [{""driver"": ""Carlos Sainz"", ""new_team"": ""Renault"", ""previous_team"": ""Toro Rosso""}]}]}",,,,,,,,,
+R14,primary_team_changes,List driver team changes between the 2022 and 2023 seasons.,Zero-shot,openai/gpt-oss-20b,LLM,"**Driver team changes between 2022 and 2023**
+
+| Driver | Previous team (2022) | New team (2023) |
+|--------|----------------------|-----------------|
+| Fernando Alonso | Alpine F1 Team | Aston Martin |
+| Pierre Gasly | AlphaTauri | Alpine F1 Team |
+| Nico Hülkenberg | Aston Martin | Haas F1 Team |
+| Daniel Ricciardo | McLaren | AlphaTauri |
+| Nyck de Vries | Williams | AlphaTauri |
+
+**Scope**  
+* Includes drivers who scored results in both the 2022 and 2023 seasons.  
+* The primary constructor is defined as the one with the most entries in that season; ties are resolved by the lower constructor ID.  
+* A renamed constructor that receives a new ID is considered a change.
+
+**Evidence**  
+The supplied data lists 5 changes, confirming the above list.",,1.221,395,518,"{""question"": ""List driver team changes between the 2022 and 2023 seasons."", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2022, ""end"": 2023}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2022, ""to_year"": 2023, ""drivers_compared"": 19, ""changed_count"": 5, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Aston Martin"", ""previous_team"": ""Alpine F1 Team""}, {""driver"": ""Pierre Gasly"", ""new_team"": ""Alpine F1 Team"", ""previous_team"": ""AlphaTauri""}, {""driver"": ""Nico Hülkenberg"", ""new_team"": ""Haas F1 Team"", ""previous_team"": ""Aston Martin""}, {""driver"": ""Daniel Ricciardo"", ""new_team"": ""AlphaTauri"", ""previous_team"": ""McLaren""}, {""driver"": ""Nyck de Vries"", ""new_team"": ""AlphaTauri"", ""previous_team"": ""Williams""}]}]}",,,,,,,,,
+R14,primary_team_changes,List driver team changes between the 2022 and 2023 seasons.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope** – The evidence covers drivers who scored results in both the 2022 and 2023 seasons. The primary constructor for each season is defined as the one with the most entries (ties broken by lower constructor ID). A constructor that has been renamed and given a new ID is treated as a different team, so any driver moving to such a team is counted as a change.
+
+**Driver team changes (2022 → 2023)**  
+| Driver | 2022 Team (previous) | 2023 Team (new) |
+|--------|----------------------|-----------------|
+| Fernando Alonso | Alpine F1 Team | Aston Martin |
+| Pierre Gasly | AlphaTauri | Alpine F1 Team |
+| Nico Hülkenberg | Aston Martin | Haas F1 Team |
+| Daniel Ricciardo | McLaren | AlphaTauri |
+| Nyck de Vries | Williams | AlphaTauri |
+
+**Summary** – Out of the 19 drivers compared, 5 changed teams between the two seasons, as listed above. No additional evidence is provided for other drivers, so only these five changes can be confirmed.",,1.473,395,322,"{""question"": ""List driver team changes between the 2022 and 2023 seasons."", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2022, ""end"": 2023}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2022, ""to_year"": 2023, ""drivers_compared"": 19, ""changed_count"": 5, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Aston Martin"", ""previous_team"": ""Alpine F1 Team""}, {""driver"": ""Pierre Gasly"", ""new_team"": ""Alpine F1 Team"", ""previous_team"": ""AlphaTauri""}, {""driver"": ""Nico Hülkenberg"", ""new_team"": ""Haas F1 Team"", ""previous_team"": ""Aston Martin""}, {""driver"": ""Daniel Ricciardo"", ""new_team"": ""AlphaTauri"", ""previous_team"": ""McLaren""}, {""driver"": ""Nyck de Vries"", ""new_team"": ""AlphaTauri"", ""previous_team"": ""Williams""}]}]}",,,,,,,,,
+R14,primary_team_changes,List driver team changes between the 2022 and 2023 seasons.,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the provided evidence comparing the 2022 and 2023 F1 seasons, there were **5 driver team changes** among the 19 drivers who have results in both seasons.
+
+The specific changes are:
+
+*   **Fernando Alonso**: Moved from Alpine F1 Team to Aston Martin
+*   **Pierre Gasly**: Moved from AlphaTauri to Alpine F1 Team
+*   **Nico Hülkenberg**: Moved from Aston Martin to Haas F1 Team
+*   **Daniel Ricciardo**: Moved from McLaren to AlphaTauri
+*   **Nyck de Vries**: Moved from Williams to AlphaTauri",,1.616,356,141,"{""question"": ""List driver team changes between the 2022 and 2023 seasons."", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2022, ""end"": 2023}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2022, ""to_year"": 2023, ""drivers_compared"": 19, ""changed_count"": 5, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Aston Martin"", ""previous_team"": ""Alpine F1 Team""}, {""driver"": ""Pierre Gasly"", ""new_team"": ""Alpine F1 Team"", ""previous_team"": ""AlphaTauri""}, {""driver"": ""Nico Hülkenberg"", ""new_team"": ""Haas F1 Team"", ""previous_team"": ""Aston Martin""}, {""driver"": ""Daniel Ricciardo"", ""new_team"": ""AlphaTauri"", ""previous_team"": ""McLaren""}, {""driver"": ""Nyck de Vries"", ""new_team"": ""AlphaTauri"", ""previous_team"": ""Williams""}]}]}",,,,,,,,,
+R15,primary_team_changes,Which drivers changed teams from 2013 to 2014?,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope**  
+- Drivers who had race results in both 2013 and 2014.  
+- Their “primary” constructor for each season is defined as the constructor with the most entries; ties are broken by the lower constructor ID.  
+- A renamed constructor that received a new ID counts as a change.
+
+**Primary team changes from 2013 → 2014**
+
+| Driver | 2013 team (primary) | 2014 team (primary) |
+|--------|---------------------|---------------------|
+| Nico Hülkenberg | Sauber | Force India |
+| Pastor Maldonado | Williams | Lotus F1 |
+| Felipe Massa | Ferrari | Williams |
+| Sergio Pérez | McLaren | Force India |
+| Daniel Ricciardo | Toro Rosso | Red Bull |
+| Kimi Räikkönen | Lotus F1 | Ferrari |
+| Adrian Sutil | Force India | Sauber |
+
+**Summary**  
+- A total of **7 drivers** changed their primary constructor between the 2013 and 2014 seasons.  
+- The evidence above fully covers the requested changes.",,1.112,435,366,"{""question"": ""Which drivers changed teams from 2013 to 2014?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2013, ""end"": 2014}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2013, ""to_year"": 2014, ""drivers_compared"": 18, ""changed_count"": 7, ""changes"": [{""driver"": ""Nico Hülkenberg"", ""new_team"": ""Force India"", ""previous_team"": ""Sauber""}, {""driver"": ""Pastor Maldonado"", ""new_team"": ""Lotus F1"", ""previous_team"": ""Williams""}, {""driver"": ""Felipe Massa"", ""new_team"": ""Williams"", ""previous_team"": ""Ferrari""}, {""driver"": ""Sergio Pérez"", ""new_team"": ""Force India"", ""previous_team"": ""McLaren""}, {""driver"": ""Daniel Ricciardo"", ""new_team"": ""Red Bull"", ""previous_team"": ""Toro Rosso""}, {""driver"": ""Kimi Räikkönen"", ""new_team"": ""Ferrari"", ""previous_team"": ""Lotus F1""}, {""driver"": ""Adrian Sutil"", ""new_team"": ""Sauber"", ""previous_team"": ""Force India""}]}]}",,,,,,,,,
+R15,primary_team_changes,Which drivers changed teams from 2013 to 2014?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope applied** – Drivers who had race results in both the 2013 and 2014 seasons. The “primary” constructor for each driver is the team with the most entries that season (ties broken by the lower constructor ID). A renamed constructor that receives a new ID is treated as a different team.
+
+**Drivers who changed their primary team between 2013 and 2014 (7 of the 18 drivers compared):**
+
+| Driver | 2013 team (previous) | 2014 team (new) |
+|--------|----------------------|-----------------|
+| Nico Hülkenberg | Sauber | Force India |
+| Pastor Maldonado | Williams | Lotus F1 |
+| Felipe Massa | Ferrari | Williams |
+| Sergio Pérez | McLaren | Force India |
+| Daniel Ricciardo | Toro Rosso | Red Bull |
+| Kimi Räikkönen | Lotus F1 | Ferrari |
+| Adrian Sutil | Force India | Sauber |
+
+*Evidence*: The supplied result set lists these seven drivers, their 2013 primary teams, and their 2014 primary teams, with a total “changed_count” of 7. No additional drivers are indicated as having switched teams, so the answer is limited to the drivers above.",,1.968,435,471,"{""question"": ""Which drivers changed teams from 2013 to 2014?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2013, ""end"": 2014}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2013, ""to_year"": 2014, ""drivers_compared"": 18, ""changed_count"": 7, ""changes"": [{""driver"": ""Nico Hülkenberg"", ""new_team"": ""Force India"", ""previous_team"": ""Sauber""}, {""driver"": ""Pastor Maldonado"", ""new_team"": ""Lotus F1"", ""previous_team"": ""Williams""}, {""driver"": ""Felipe Massa"", ""new_team"": ""Williams"", ""previous_team"": ""Ferrari""}, {""driver"": ""Sergio Pérez"", ""new_team"": ""Force India"", ""previous_team"": ""McLaren""}, {""driver"": ""Daniel Ricciardo"", ""new_team"": ""Red Bull"", ""previous_team"": ""Toro Rosso""}, {""driver"": ""Kimi Räikkönen"", ""new_team"": ""Ferrari"", ""previous_team"": ""Lotus F1""}, {""driver"": ""Adrian Sutil"", ""new_team"": ""Sauber"", ""previous_team"": ""Force India""}]}]}",,,,,,,,,
+R15,primary_team_changes,Which drivers changed teams from 2013 to 2014?,Zero-shot,qwen/qwen3.8-27b,LLM,"Seven drivers changed primary teams from 2013 to 2014. The changes are:
+*   Nico Hülkenberg: Sauber to Force India
+*   Pastor Maldonado: Williams to Lotus F1
+*   Felipe Massa: Ferrari to Williams
+*   Sergio Pérez: McLaren to Force India
+*   Daniel Ricciardo: Toro Rosso to Red Bull
+*   Kimi Räikkönen: Lotus F1 to Ferrari
+*   Adrian Sutil: Force India to Sauber",,0.87,392,106,"{""question"": ""Which drivers changed teams from 2013 to 2014?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2013, ""end"": 2014}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2013, ""to_year"": 2014, ""drivers_compared"": 18, ""changed_count"": 7, ""changes"": [{""driver"": ""Nico Hülkenberg"", ""new_team"": ""Force India"", ""previous_team"": ""Sauber""}, {""driver"": ""Pastor Maldonado"", ""new_team"": ""Lotus F1"", ""previous_team"": ""Williams""}, {""driver"": ""Felipe Massa"", ""new_team"": ""Williams"", ""previous_team"": ""Ferrari""}, {""driver"": ""Sergio Pérez"", ""new_team"": ""Force India"", ""previous_team"": ""McLaren""}, {""driver"": ""Daniel Ricciardo"", ""new_team"": ""Red Bull"", ""previous_team"": ""Toro Rosso""}, {""driver"": ""Kimi Räikkönen"", ""new_team"": ""Ferrari"", ""previous_team"": ""Lotus F1""}, {""driver"": ""Adrian Sutil"", ""new_team"": ""Sauber"", ""previous_team"": ""Force India""}]}]}",,,,,,,,,
+R16,primary_team_changes,Who switched teams between 2009 and 2010?,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope of the analysis**  
+- Only drivers who had race results in both 2009 and 2010 are considered.  
+- The “primary constructor” for each season is the team with the most entries; ties are resolved by the lower constructor ID.  
+- A renamed constructor that receives a new ID is treated as a team change.
+
+**Drivers who switched teams between 2009 and 2010**
+
+| Driver | 2009 team | 2010 team |
+|--------|-----------|-----------|
+| Fernando Alonso | Renault | Ferrari |
+| Rubens Barrichello | Brawn | Williams |
+| Jenson Button | Brawn | McLaren |
+| Timo Glock | Toyota | Virgin |
+| Nick Heidfeld | BMW Sauber | Sauber |
+| Kamui Kobayashi | Toyota | Sauber |
+| Heikki Kovalainen | McLaren | Lotus |
+| Robert Kubica | BMW Sauber | Renault |
+| Nico Rosberg | Williams | Mercedes |
+| Jarno Trulli | Toyota | Lotus |
+
+These ten drivers changed primary constructors between the two seasons.",,1.519,497,601,"{""question"": ""Who switched teams between 2009 and 2010?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2009, ""end"": 2010}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2009, ""to_year"": 2010, ""drivers_compared"": 18, ""changed_count"": 10, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Ferrari"", ""previous_team"": ""Renault""}, {""driver"": ""Rubens Barrichello"", ""new_team"": ""Williams"", ""previous_team"": ""Brawn""}, {""driver"": ""Jenson Button"", ""new_team"": ""McLaren"", ""previous_team"": ""Brawn""}, {""driver"": ""Timo Glock"", ""new_team"": ""Virgin"", ""previous_team"": ""Toyota""}, {""driver"": ""Nick Heidfeld"", ""new_team"": ""Sauber"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Kamui Kobayashi"", ""new_team"": ""Sauber"", ""previous_team"": ""Toyota""}, {""driver"": ""Heikki Kovalainen"", ""new_team"": ""Lotus"", ""previous_team"": ""McLaren""}, {""driver"": ""Robert Kubica"", ""new_team"": ""Renault"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Nico Rosberg"", ""new_team"": ""Mercedes"", ""previous_team"": ""Williams""}, {""driver"": ""Jarno Trulli"", ""new_team"": ""Lotus"", ""previous_team"": ""Toyota""}]}]}",,,,,,,,,
+R16,primary_team_changes,Who switched teams between 2009 and 2010?,Zero-shot,openai/gpt-oss-120b,LLM,"**Drivers who switched teams between the 2009 and 2010 seasons**  
+(according to the supplied evidence and the defined scope – drivers must have results in both seasons, and the “primary” constructor is the one with the most entries for that season; a renamed constructor with a new ID is treated as a change)
+
+| Driver | 2009 team (previous) | 2010 team (new) |
+|--------|---------------------|-----------------|
+| Fernando Alonso | Renault | Ferrari |
+| Rubens Barrichello | Brawn | Williams |
+| Jenson Button | Brawn | McLaren |
+| Timo Glock | Toyota | Virgin |
+| Nick Heidfeld | BMW Sauber | Sauber |
+| Kamui Kobayashi | Toyota | Sauber |
+| Heikki Kovalainen | McLaren | Lotus |
+| Robert Kubica | BMW Sauber | Renault |
+| Nico Rosberg | Williams | Mercedes |
+| Jarno Trulli | Toyota | Lotus |
+
+**Scope** – The list includes only those drivers who appeared in the results for both 2009 and 2010 and whose primary constructor (the one with the most entries in a season, ties broken by lower constructor ID) changed between the two seasons. A constructor that was renamed and given a new ID is counted as a change.  
+
+*Evidence:* The JSON response reports 10 drivers who changed teams, exactly matching the table above. No additional evidence is required.",,1.744,497,574,"{""question"": ""Who switched teams between 2009 and 2010?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2009, ""end"": 2010}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2009, ""to_year"": 2010, ""drivers_compared"": 18, ""changed_count"": 10, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Ferrari"", ""previous_team"": ""Renault""}, {""driver"": ""Rubens Barrichello"", ""new_team"": ""Williams"", ""previous_team"": ""Brawn""}, {""driver"": ""Jenson Button"", ""new_team"": ""McLaren"", ""previous_team"": ""Brawn""}, {""driver"": ""Timo Glock"", ""new_team"": ""Virgin"", ""previous_team"": ""Toyota""}, {""driver"": ""Nick Heidfeld"", ""new_team"": ""Sauber"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Kamui Kobayashi"", ""new_team"": ""Sauber"", ""previous_team"": ""Toyota""}, {""driver"": ""Heikki Kovalainen"", ""new_team"": ""Lotus"", ""previous_team"": ""McLaren""}, {""driver"": ""Robert Kubica"", ""new_team"": ""Renault"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Nico Rosberg"", ""new_team"": ""Mercedes"", ""previous_team"": ""Williams""}, {""driver"": ""Jarno Trulli"", ""new_team"": ""Lotus"", ""previous_team"": ""Toyota""}]}]}",,,,,,,,,
+R16,primary_team_changes,Who switched teams between 2009 and 2010?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the provided data, **10** drivers switched primary teams between the 2009 and 2010 seasons. The specific changes are:
+
+*   **Fernando Alonso**: Renault → Ferrari
+*   **Rubens Barrichello**: Brawn → Williams
+*   **Jenson Button**: Brawn → McLaren
+*   **Timo Glock**: Toyota → Virgin
+*   **Nick Heidfeld**: BMW Sauber → Sauber
+*   **Kamui Kobayashi**: Toyota → Sauber
+*   **Heikki Kovalainen**: McLaren → Lotus
+*   **Robert Kubica**: BMW Sauber → Renault
+*   **Nico Rosberg**: Williams → Mercedes
+*   **Jarno Trulli**: Toyota → Lotus
+
+This comparison includes drivers with results in both seasons, where the primary constructor is defined as the team with the most entries in that season (ties resolved by lower constructor ID).",,0.98,459,197,"{""question"": ""Who switched teams between 2009 and 2010?"", ""intent"": ""primary_team_changes"", ""entities"": {""intent"": ""primary_team_changes"", ""start"": 2009, ""end"": 2010}, ""scope"": ""Includes drivers with results in both named seasons. Primary constructor has the most entries in that season, with ties resolved by lower constructor ID. A renamed constructor with a new ID counts as a change."", ""results"": [{""from_year"": 2009, ""to_year"": 2010, ""drivers_compared"": 18, ""changed_count"": 10, ""changes"": [{""driver"": ""Fernando Alonso"", ""new_team"": ""Ferrari"", ""previous_team"": ""Renault""}, {""driver"": ""Rubens Barrichello"", ""new_team"": ""Williams"", ""previous_team"": ""Brawn""}, {""driver"": ""Jenson Button"", ""new_team"": ""McLaren"", ""previous_team"": ""Brawn""}, {""driver"": ""Timo Glock"", ""new_team"": ""Virgin"", ""previous_team"": ""Toyota""}, {""driver"": ""Nick Heidfeld"", ""new_team"": ""Sauber"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Kamui Kobayashi"", ""new_team"": ""Sauber"", ""previous_team"": ""Toyota""}, {""driver"": ""Heikki Kovalainen"", ""new_team"": ""Lotus"", ""previous_team"": ""McLaren""}, {""driver"": ""Robert Kubica"", ""new_team"": ""Renault"", ""previous_team"": ""BMW Sauber""}, {""driver"": ""Nico Rosberg"", ""new_team"": ""Mercedes"", ""previous_team"": ""Williams""}, {""driver"": ""Jarno Trulli"", ""new_team"": ""Lotus"", ""previous_team"": ""Toyota""}]}]}",,,,,,,,,
+R17,teammate_head_to_head,"Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?",Zero-shot,openai/gpt-oss-20b,LLM,"**Scope**: Shared GP races for the McLaren constructor across seasons. Lower position order finishes are considered “ahead.” For shared drives, each driver’s best order per race is used.
+
+**Evidence**:
+- Jenson Button finished ahead in 26 races.
+- Lewis Hamilton finished ahead in 32 races.
+
+**Answer**: Lewis Hamilton finished ahead more often than Jenson Button at McLaren.",,2.146,305,164,"{""question"": ""Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 18, ""name"": ""Jenson Button""}, ""second"": {""id"": 1, ""name"": ""Lewis Hamilton""}, ""team"": {""id"": 1, ""name"": ""McLaren""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Jenson Button"", ""driver_b"": ""Lewis Hamilton"", ""team"": ""McLaren"", ""shared_races"": 58, ""a_ahead"": 26, ""b_ahead"": 32, ""ties"": 0}]}",,,,,,,,,
+R17,teammate_head_to_head,"Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?",Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Shared Grand Prix races for the McLaren constructor across seasons (each driver’s best finishing order per race).
+
+**Result:**  
+- Jenson Button finished ahead of Lewis Hamilton in **26** shared races.  
+- Lewis Hamilton finished ahead of Jenson Button in **32** shared races.  
+
+**Answer:** Lewis Hamilton finished ahead more often than Jenson Button while they were teammates at McLaren.",,1.254,305,190,"{""question"": ""Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 18, ""name"": ""Jenson Button""}, ""second"": {""id"": 1, ""name"": ""Lewis Hamilton""}, ""team"": {""id"": 1, ""name"": ""McLaren""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Jenson Button"", ""driver_b"": ""Lewis Hamilton"", ""team"": ""McLaren"", ""shared_races"": 58, ""a_ahead"": 26, ""b_ahead"": 32, ""ties"": 0}]}",,,,,,,,,
+R17,teammate_head_to_head,"Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?",Zero-shot,qwen/qwen3.8-27b,LLM,"At McLaren, Lewis Hamilton finished ahead of Jenson Button more often. In the 58 GP races shared by the two teammates, Hamilton was ahead in 32 races, while Button was ahead in 26 races, with no ties.",,2.579,255,51,"{""question"": ""Who finished ahead more often, Jenson Button or Lewis Hamilton at McLaren?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 18, ""name"": ""Jenson Button""}, ""second"": {""id"": 1, ""name"": ""Lewis Hamilton""}, ""team"": {""id"": 1, ""name"": ""McLaren""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Jenson Button"", ""driver_b"": ""Lewis Hamilton"", ""team"": ""McLaren"", ""shared_races"": 58, ""a_ahead"": 26, ""b_ahead"": 32, ""ties"": 0}]}",,,,,,,,,
+R18,teammate_head_to_head,Compare teammates Fernando Alonso and Felipe Massa at Ferrari.,Zero-shot,openai/gpt-oss-20b,LLM,"**Teammates Fernando Alonso vs. Felipe Massa – Ferrari**  
+*Scope:* Shared GP races for this constructor across seasons. Lower positionOrder finishes are considered ahead, and for shared drives each driver’s best order per race is used.  
+
+**Evidence (77 shared races):**  
+- **Alonso ahead of Massa:** 65 races (≈ 84 %)  
+- **Massa ahead of Alonso:** 12 races (≈ 16 %)  
+- **Ties:** 0 races  
+
+**Interpretation:** Alonso consistently finished ahead of Massa in the vast majority of shared Ferrari races, indicating a stronger head‑to‑head performance. No evidence suggests any ties.",,0.986,299,349,"{""question"": ""Compare teammates Fernando Alonso and Felipe Massa at Ferrari."", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 4, ""name"": ""Fernando Alonso""}, ""second"": {""id"": 13, ""name"": ""Felipe Massa""}, ""team"": {""id"": 6, ""name"": ""Ferrari""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Fernando Alonso"", ""driver_b"": ""Felipe Massa"", ""team"": ""Ferrari"", ""shared_races"": 77, ""a_ahead"": 65, ""b_ahead"": 12, ""ties"": 0}]}",,,,,,,,,
+R18,teammate_head_to_head,Compare teammates Fernando Alonso and Felipe Massa at Ferrari.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Shared Grand Prix races for the Ferrari constructor across seasons (each driver’s best finishing position per race is used; a lower positionOrder means a finish ahead).
+
+**Comparison (Ferrari teammates):**  
+- **Shared races:** 77  
+- **Fernando Alonso ahead of Felipe Massa:** 65 times  
+- **Felipe Massa ahead of Fernando Alonso:** 12 times  
+- **Ties:** 0  
+
+**Result:** Within the 77 races they both entered for Ferrari, Alonso finished ahead of Massa far more often (65 vs. 12).",,1.889,299,279,"{""question"": ""Compare teammates Fernando Alonso and Felipe Massa at Ferrari."", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 4, ""name"": ""Fernando Alonso""}, ""second"": {""id"": 13, ""name"": ""Felipe Massa""}, ""team"": {""id"": 6, ""name"": ""Ferrari""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Fernando Alonso"", ""driver_b"": ""Felipe Massa"", ""team"": ""Ferrari"", ""shared_races"": 77, ""a_ahead"": 65, ""b_ahead"": 12, ""ties"": 0}]}",,,,,,,,,
+R18,teammate_head_to_head,Compare teammates Fernando Alonso and Felipe Massa at Ferrari.,Zero-shot,qwen/qwen3.8-27b,LLM,"Fernando Alonso and Felipe Massa shared 77 Grand Prix races with Ferrari. In those head-to-head comparisons, Alonso finished ahead of Massa in 65 races, while Massa finished ahead in 12. There were no ties.",,0.728,250,49,"{""question"": ""Compare teammates Fernando Alonso and Felipe Massa at Ferrari."", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 4, ""name"": ""Fernando Alonso""}, ""second"": {""id"": 13, ""name"": ""Felipe Massa""}, ""team"": {""id"": 6, ""name"": ""Ferrari""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Fernando Alonso"", ""driver_b"": ""Felipe Massa"", ""team"": ""Ferrari"", ""shared_races"": 77, ""a_ahead"": 65, ""b_ahead"": 12, ""ties"": 0}]}",,,,,,,,,
+R19,teammate_head_to_head,Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari.,Zero-shot,openai/gpt-oss-20b,LLM,"**Head‑to‑head at Ferrari**  
+- **Scope**: Shared GP races for Ferrari across seasons (lower position‑order finishes count as “ahead”). Shared drives are counted using each driver’s best finishing order per race.  
+- **Result**: Out of 81 shared races, Kimi Räikkönen finished ahead 23 times, Sebastian Vettel ahead 58 times, with no ties.  
+
+Thus, Vettel outpaced Räikkönen by 35 races while driving for Ferrari.",,4.713,310,317,"{""question"": ""Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari."", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 8, ""name"": ""Kimi Räikkönen""}, ""second"": {""id"": 20, ""name"": ""Sebastian Vettel""}, ""team"": {""id"": 6, ""name"": ""Ferrari""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Kimi Räikkönen"", ""driver_b"": ""Sebastian Vettel"", ""team"": ""Ferrari"", ""shared_races"": 81, ""a_ahead"": 23, ""b_ahead"": 58, ""ties"": 0}]}",,,,,,,,,
+R19,teammate_head_to_head,Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope** – Shared Grand‑Prix races for the Ferrari constructor (all seasons). The driver with the lower finishing position (order) is counted as ahead, and for any race in which both drivers drove the same car the best finishing order for each driver is used.
+
+**Head‑to‑head (Ferrari)**  
+- Shared races: 81  
+- Kimi Räikkönen ahead of Sebastian Vettel: 23  
+- Sebastian Vettel ahead of Kimi Räikkönen: 58  
+- Ties: 0  
+
+*The evidence fully covers the requested head‑to‑head comparison.*",,2.373,310,369,"{""question"": ""Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari."", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 8, ""name"": ""Kimi Räikkönen""}, ""second"": {""id"": 20, ""name"": ""Sebastian Vettel""}, ""team"": {""id"": 6, ""name"": ""Ferrari""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Kimi Räikkönen"", ""driver_b"": ""Sebastian Vettel"", ""team"": ""Ferrari"", ""shared_races"": 81, ""a_ahead"": 23, ""b_ahead"": 58, ""ties"": 0}]}",,,,,,,,,
+R19,teammate_head_to_head,Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari.,Zero-shot,qwen/qwen3.8-27b,LLM,"Between 2010 and 2015, Kimi Räikkönen and Sebastian Vettel were teammates at Ferrari for a total of 81 Grand Prix races. In their head-to-head comparison, Sebastian Vettel finished ahead of Kimi Räikkönen in 58 races, while Kimi Räikkönen finished ahead in 23 races. There were no ties in their shared results.",,1.799,262,85,"{""question"": ""Head to head between Kimi Räikkönen and Sebastian Vettel at Ferrari."", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 8, ""name"": ""Kimi Räikkönen""}, ""second"": {""id"": 20, ""name"": ""Sebastian Vettel""}, ""team"": {""id"": 6, ""name"": ""Ferrari""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Kimi Räikkönen"", ""driver_b"": ""Sebastian Vettel"", ""team"": ""Ferrari"", ""shared_races"": 81, ""a_ahead"": 23, ""b_ahead"": 58, ""ties"": 0}]}",,,,,,,,,
+R20,teammate_head_to_head,"Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?",Zero-shot,openai/gpt-oss-20b,LLM,"**Answer**  
+Max Verstappen finished ahead more often than Daniel Ricciardo at Red Bull.
+
+**Evidence**  
+- Shared races: **58**  
+- Ricciardo ahead: **24**  
+- Verstappen ahead: **34**  
+- Ties: **0**
+
+**Scope**  
+Shared GP races for this constructor across seasons, counting lower positionOrder finishes as “ahead.” Shared drives use each driver’s best order per race.",,0.987,311,283,"{""question"": ""Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 817, ""name"": ""Daniel Ricciardo""}, ""second"": {""id"": 830, ""name"": ""Max Verstappen""}, ""team"": {""id"": 9, ""name"": ""Red Bull""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Daniel Ricciardo"", ""driver_b"": ""Max Verstappen"", ""team"": ""Red Bull"", ""shared_races"": 58, ""a_ahead"": 24, ""b_ahead"": 34, ""ties"": 0}]}",,,,,,,,,
+R20,teammate_head_to_head,"Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?",Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Shared Grand Prix races for the Red Bull team across all seasons (58 races total).  
+
+**Result:**  
+- Daniel Ricciardo finished ahead of Max Verstappen 24 times.  
+- Max Verstappen finished ahead of Daniel Ricciardo 34 times.  
+
+**Answer:** Max Verstappen finished ahead of Daniel Ricciardo more often.",,0.868,311,164,"{""question"": ""Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 817, ""name"": ""Daniel Ricciardo""}, ""second"": {""id"": 830, ""name"": ""Max Verstappen""}, ""team"": {""id"": 9, ""name"": ""Red Bull""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Daniel Ricciardo"", ""driver_b"": ""Max Verstappen"", ""team"": ""Red Bull"", ""shared_races"": 58, ""a_ahead"": 24, ""b_ahead"": 34, ""ties"": 0}]}",,,,,,,,,
+R20,teammate_head_to_head,"Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?",Zero-shot,qwen/qwen3.8-27b,LLM,"At Red Bull, Max Verstappen finished ahead more often than Daniel Ricciardo.
+
+According to the data covering their 58 shared Grand Prix races:
+*   **Max Verstappen** finished ahead in **34** of the 58 races.
+*   **Daniel Ricciardo** finished ahead in **24** of the 58 races.
+
+There were no ties in finishing position between the two drivers at the team.",,0.954,260,92,"{""question"": ""Who finished ahead more often, Daniel Ricciardo or Max Verstappen at Red Bull?"", ""intent"": ""teammate_head_to_head"", ""entities"": {""intent"": ""teammate_head_to_head"", ""first"": {""id"": 817, ""name"": ""Daniel Ricciardo""}, ""second"": {""id"": 830, ""name"": ""Max Verstappen""}, ""team"": {""id"": 9, ""name"": ""Red Bull""}}, ""scope"": ""Shared GP races for this constructor across seasons. Lower positionOrder finishes ahead. Shared drives use each driver's best order per race."", ""results"": [{""driver_a"": ""Daniel Ricciardo"", ""driver_b"": ""Max Verstappen"", ""team"": ""Red Bull"", ""shared_races"": 58, ""a_ahead"": 24, ""b_ahead"": 34, ""ties"": 0}]}",,,,,,,,,
+R21,race_podium,Name the three podium finishers at the 2018 Mexican Grand Prix.,Zero-shot,openai/gpt-oss-20b,LLM,"**Official Grand Prix podium positions at the 2018 Mexican Grand Prix**
+
+1. **Max Verstappen** – 1st place  
+2. **Sebastian Vettel** – 2nd place  
+3. **Kimi Räikkönen** – 3rd place",,0.903,419,174,"{""question"": ""Name the three podium finishers at the 2018 Mexican Grand Prix."", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2018, ""race"": {""id"": ""Mexican Grand Prix"", ""name"": ""Mexican Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24143, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24144, ""position"": 2, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24145, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R21,race_podium,Name the three podium finishers at the 2018 Mexican Grand Prix.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Official Grand Prix podium positions  
+
+**Podium finishers – 2018 Mexican Grand Prix**
+
+- Position 1: Max Verstappen (driver_id 830)  
+- Position 2: Sebastian Vettel (driver_id 20)  
+- Position 3: Kimi Räikkönen (driver_id 8)",,0.981,419,157,"{""question"": ""Name the three podium finishers at the 2018 Mexican Grand Prix."", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2018, ""race"": {""id"": ""Mexican Grand Prix"", ""name"": ""Mexican Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24143, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24144, ""position"": 2, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24145, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R21,race_podium,Name the three podium finishers at the 2018 Mexican Grand Prix.,Zero-shot,qwen/qwen3.8-27b,LLM,"The three podium finishers at the 2018 Mexican Grand Prix were Max Verstappen (1st), Sebastian Vettel (2nd), and Kimi Räikkönen (3rd).",,1.049,392,41,"{""question"": ""Name the three podium finishers at the 2018 Mexican Grand Prix."", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2018, ""race"": {""id"": ""Mexican Grand Prix"", ""name"": ""Mexican Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24143, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24144, ""position"": 2, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1007, ""race_name"": ""Mexican Grand Prix"", ""year"": 2018, ""result_id"": 24145, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R22,race_podium,Who took the podium at the 2022 Hungarian Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Official podium for the 2022 Hungarian Grand Prix (2022, Hungarian Grand Prix):**
+
+| Position | Driver |
+|----------|--------|
+| 1 | Max Verstappen |
+| 2 | Lewis Hamilton |
+| 3 | George Russell |
+
+*Scope: Official Grand Prix podium positions.*",,0.955,413,194,"{""question"": ""Who took the podium at the 2022 Hungarian Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2022, ""race"": {""id"": ""Hungarian Grand Prix"", ""name"": ""Hungarian Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25646, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25647, ""position"": 2, ""driver_id"": 1, ""driver"": ""Lewis Hamilton"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25648, ""position"": 3, ""driver_id"": 847, ""driver"": ""George Russell"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R22,race_podium,Who took the podium at the 2022 Hungarian Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Official Grand Prix podium positions.
+
+**2022 Hungarian Grand Prix podium**
+
+- Position 1 – Max Verstappen (driver_id 830)  
+- Position 2 – Lewis Hamilton (driver_id 1)  
+- Position 3 – George Russell (driver_id 847)",,2.24,413,195,"{""question"": ""Who took the podium at the 2022 Hungarian Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2022, ""race"": {""id"": ""Hungarian Grand Prix"", ""name"": ""Hungarian Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25646, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25647, ""position"": 2, ""driver_id"": 1, ""driver"": ""Lewis Hamilton"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25648, ""position"": 3, ""driver_id"": 847, ""driver"": ""George Russell"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R22,race_podium,Who took the podium at the 2022 Hungarian Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"At the 2022 Hungarian Grand Prix, the podium finishers were:
+
+1.  **Max Verstappen**
+2.  **Lewis Hamilton**
+3.  **George Russell**",,0.649,386,43,"{""question"": ""Who took the podium at the 2022 Hungarian Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2022, ""race"": {""id"": ""Hungarian Grand Prix"", ""name"": ""Hungarian Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25646, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25647, ""position"": 2, ""driver_id"": 1, ""driver"": ""Lewis Hamilton"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1086, ""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""result_id"": 25648, ""position"": 3, ""driver_id"": 847, ""driver"": ""George Russell"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R23,race_podium,Give me the top 3 at the 2021 French Grand Prix.,Zero-shot,openai/gpt-oss-20b,LLM,"**Official 2021 French Grand Prix podium**
+
+1. Max Verstappen  
+2. Lewis Hamilton  
+3. Sergio Pérez
+
+*Evidence supplied: race results for positions 1–3 at the 2021 French Grand Prix.*",,0.587,412,121,"{""question"": ""Give me the top 3 at the 2021 French Grand Prix."", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25086, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25087, ""position"": 2, ""driver_id"": 1, ""driver"": ""Lewis Hamilton"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25088, ""position"": 3, ""driver_id"": 815, ""driver"": ""Sergio Pérez"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R23,race_podium,Give me the top 3 at the 2021 French Grand Prix.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Official Grand Prix podium positions  
+
+**2021 French Grand Prix – Top 3**
+
+| Position | Driver |
+|----------|--------|
+| 1 | Max Verstappen (driver_id 830) |
+| 2 | Lewis Hamilton (driver_id 1) |
+| 3 | Sergio Pérez (driver_id 815) |
+
+*Evidence provided includes the exact podium positions for the 2021 French Grand Prix.*",,1.518,412,165,"{""question"": ""Give me the top 3 at the 2021 French Grand Prix."", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25086, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25087, ""position"": 2, ""driver_id"": 1, ""driver"": ""Lewis Hamilton"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25088, ""position"": 3, ""driver_id"": 815, ""driver"": ""Sergio Pérez"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R23,race_podium,Give me the top 3 at the 2021 French Grand Prix.,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the official Grand Prix podium positions for the 2021 French Grand Prix, the top three finishers were:
+
+1. **Max Verstappen**
+2. **Lewis Hamilton**
+3. **Sergio Pérez**",,1.796,385,51,"{""question"": ""Give me the top 3 at the 2021 French Grand Prix."", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25086, ""position"": 1, ""driver_id"": 830, ""driver"": ""Max Verstappen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25087, ""position"": 2, ""driver_id"": 1, ""driver"": ""Lewis Hamilton"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 1059, ""race_name"": ""French Grand Prix"", ""year"": 2021, ""result_id"": 25088, ""position"": 3, ""driver_id"": 815, ""driver"": ""Sergio Pérez"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R24,race_podium,Who shared the podium at the 2015 Singapore Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Official Grand Prix podium positions for the 2015 Singapore Grand Prix**
+
+- 1st place – Sebastian Vettel  
+- 2nd place – Daniel Ricciardo  
+- 3rd place – Kimi Räikkönen",,0.775,410,118,"{""question"": ""Who shared the podium at the 2015 Singapore Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2015, ""race"": {""id"": ""Singapore Grand Prix"", ""name"": ""Singapore Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22776, ""position"": 1, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22777, ""position"": 2, ""driver_id"": 817, ""driver"": ""Daniel Ricciardo"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22778, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R24,race_podium,Who shared the podium at the 2015 Singapore Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Official Grand Prix podium positions.
+
+**2015 Singapore Grand Prix podium**
+
+| Position | Driver |
+|----------|--------|
+| 1 | Sebastian Vettel |
+| 2 | Daniel Ricciardo |
+| 3 | Kimi Räikkönen |
+
+Thus, the podium was shared by **Sebastian Vettel**, **Daniel Ricciardo**, and **Kimi Räikkönen**.",,1.168,410,223,"{""question"": ""Who shared the podium at the 2015 Singapore Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2015, ""race"": {""id"": ""Singapore Grand Prix"", ""name"": ""Singapore Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22776, ""position"": 1, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22777, ""position"": 2, ""driver_id"": 817, ""driver"": ""Daniel Ricciardo"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22778, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R24,race_podium,Who shared the podium at the 2015 Singapore Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"At the 2015 Singapore Grand Prix, the podium was shared by:
+
+1.  **Sebastian Vettel** (Position 1)
+2.  **Daniel Ricciardo** (Position 2)
+3.  **Kimi Räikkönen** (Position 3)",,2.197,382,63,"{""question"": ""Who shared the podium at the 2015 Singapore Grand Prix?"", ""intent"": ""race_podium"", ""entities"": {""intent"": ""race_podium"", ""year"": 2015, ""race"": {""id"": ""Singapore Grand Prix"", ""name"": ""Singapore Grand Prix""}}, ""scope"": ""Official Grand Prix podium positions."", ""results"": [{""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22776, ""position"": 1, ""driver_id"": 20, ""driver"": ""Sebastian Vettel"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22777, ""position"": 2, ""driver_id"": 817, ""driver"": ""Daniel Ricciardo"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}, {""race_id"": 939, ""race_name"": ""Singapore Grand Prix"", ""year"": 2015, ""result_id"": 22778, ""position"": 3, ""driver_id"": 8, ""driver"": ""Kimi Räikkönen"", ""race_edge"": ""FOR_RACE"", ""driver_edge"": ""BY_DRIVER""}]}",,,,,,,,,
+R25,circuit_races,List races held at the Hungaroring from 2018 to 2022.,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope** – Grand Prix events held at the Hungaroring from 2018 through 2022 (inclusive).  
+
+| Year | Race name | Round |
+|------|-----------|-------|
+| 2018 | Hungarian Grand Prix | 12 |
+| 2019 | Hungarian Grand Prix | 12 |
+| 2020 | Hungarian Grand Prix | 3 |
+| 2021 | Hungarian Grand Prix | 11 |
+| 2022 | Hungarian Grand Prix | 13 |
+
+*The supplied evidence lists a Hungarian Grand Prix for each year in the requested period, so the list is complete for this scope.*",,0.788,333,330,"{""question"": ""List races held at the Hungaroring from 2018 to 2022."", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2018, ""end"": 2022, ""circuit"": {""id"": 11, ""name"": ""Hungaroring""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Hungarian Grand Prix"", ""year"": 2018, ""round"": 12}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2019, ""round"": 12}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2020, ""round"": 3}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2021, ""round"": 11}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""round"": 13}]}",,,,,,,,,
+R25,circuit_races,List races held at the Hungaroring from 2018 to 2022.,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix events held at the Hungaroring over the inclusive period 2018‑2022.
+
+- Hungarian Grand Prix – 2018 (Round 12)  
+- Hungarian Grand Prix – 2019 (Round 12)  
+- Hungarian Grand Prix – 2020 (Round 3)  
+- Hungarian Grand Prix – 2021 (Round 11)  
+- Hungarian Grand Prix – 2022 (Round 13)",,1.418,333,245,"{""question"": ""List races held at the Hungaroring from 2018 to 2022."", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2018, ""end"": 2022, ""circuit"": {""id"": 11, ""name"": ""Hungaroring""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Hungarian Grand Prix"", ""year"": 2018, ""round"": 12}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2019, ""round"": 12}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2020, ""round"": 3}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2021, ""round"": 11}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""round"": 13}]}",,,,,,,,,
+R25,circuit_races,List races held at the Hungaroring from 2018 to 2022.,Zero-shot,qwen/qwen3.8-27b,LLM,"Grand Prix events at the Hungaroring from 2018 to 2022:
+
+- 2018: Hungarian Grand Prix (Round 12)
+- 2019: Hungarian Grand Prix (Round 12)
+- 2020: Hungarian Grand Prix (Round 3)
+- 2021: Hungarian Grand Prix (Round 11)
+- 2022: Hungarian Grand Prix (Round 13)",,0.824,300,106,"{""question"": ""List races held at the Hungaroring from 2018 to 2022."", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2018, ""end"": 2022, ""circuit"": {""id"": 11, ""name"": ""Hungaroring""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Hungarian Grand Prix"", ""year"": 2018, ""round"": 12}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2019, ""round"": 12}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2020, ""round"": 3}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2021, ""round"": 11}, {""race_name"": ""Hungarian Grand Prix"", ""year"": 2022, ""round"": 13}]}",,,,,,,,,
+R26,circuit_races,Which races were held at Interlagos between 2015 and 2019?,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope:** Grand Prix events held at the Autódromo José Carlos Pace (Interlagos) between 2015 and 2019 (inclusive).
+
+**Races held at Interlagos (2015‑2019):**
+- 2015 – Brazilian Grand Prix (Round 18)  
+- 2016 – Brazilian Grand Prix (Round 20)  
+- 2017 – Brazilian Grand Prix (Round 19)  
+- 2018 – Brazilian Grand Prix (Round 20)  
+- 2019 – Brazilian Grand Prix (Round 20)",,0.957,336,226,"{""question"": ""Which races were held at Interlagos between 2015 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2015, ""end"": 2019, ""circuit"": {""id"": 18, ""name"": ""Autódromo José Carlos Pace""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Brazilian Grand Prix"", ""year"": 2015, ""round"": 18}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2016, ""round"": 20}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2017, ""round"": 19}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2018, ""round"": 20}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2019, ""round"": 20}]}",,,,,,,,,
+R26,circuit_races,Which races were held at Interlagos between 2015 and 2019?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix events held at Autódromo José Carlos Pace (Interlagos) over the inclusive period 2015‑2019.
+
+**Races held at Interlagos (2015‑2019):**
+
+| Year | Race name            | Round |
+|------|----------------------|-------|
+| 2015 | Brazilian Grand Prix | 18 |
+| 2016 | Brazilian Grand Prix | 20 |
+| 2017 | Brazilian Grand Prix | 19 |
+| 2018 | Brazilian Grand Prix | 20 |
+| 2019 | Brazilian Grand Prix | 20 |
+
+*Evidence:* The supplied results list the Brazilian Grand Prix for each year 2015 through 2019, all held at the specified circuit.",,1.298,336,278,"{""question"": ""Which races were held at Interlagos between 2015 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2015, ""end"": 2019, ""circuit"": {""id"": 18, ""name"": ""Autódromo José Carlos Pace""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Brazilian Grand Prix"", ""year"": 2015, ""round"": 18}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2016, ""round"": 20}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2017, ""round"": 19}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2018, ""round"": 20}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2019, ""round"": 20}]}",,,,,,,,,
+R26,circuit_races,Which races were held at Interlagos between 2015 and 2019?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, the following Grand Prix events were held at the Autódromo José Carlos Pace (Interlagos) between 2015 and 2019:
+
+*   **2015**: Brazilian Grand Prix (Round 18)
+*   **2016**: Brazilian Grand Prix (Round 20)
+*   **2017**: Brazilian Grand Prix (Round 19)
+*   **2018**: Brazilian Grand Prix (Round 20)
+*   **2019**: Brazilian Grand Prix (Round 20)",,3.623,304,130,"{""question"": ""Which races were held at Interlagos between 2015 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2015, ""end"": 2019, ""circuit"": {""id"": 18, ""name"": ""Autódromo José Carlos Pace""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Brazilian Grand Prix"", ""year"": 2015, ""round"": 18}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2016, ""round"": 20}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2017, ""round"": 19}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2018, ""round"": 20}, {""race_name"": ""Brazilian Grand Prix"", ""year"": 2019, ""round"": 20}]}",,,,,,,,,
+R27,circuit_races,Which events were hosted by Suzuka between 2008 and 2012?,Zero-shot,openai/gpt-oss-20b,LLM,"**Suzuka Circuit – Grand Prix events (2008‑2012)**  
+
+| Year | Race name | Round |
+|------|-----------|-------|
+| 2009 | Japanese Grand Prix | 15 |
+| 2010 | Japanese Grand Prix | 16 |
+| 2011 | Japanese Grand Prix | 15 |
+| 2012 | Japanese Grand Prix | 15 |
+
+*Evidence is available only for the 2009‑2012 Japanese Grand Prix races. There is no supplied evidence for a Suzuka‑hosted event in 2008, so we cannot confirm that year.*",,1.025,305,352,"{""question"": ""Which events were hosted by Suzuka between 2008 and 2012?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2008, ""end"": 2012, ""circuit"": {""id"": 22, ""name"": ""Suzuka Circuit""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Japanese Grand Prix"", ""year"": 2009, ""round"": 15}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2010, ""round"": 16}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2011, ""round"": 15}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2012, ""round"": 15}]}",,,,,,,,,
+R27,circuit_races,Which events were hosted by Suzuka between 2008 and 2012?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix events held at Suzuka Circuit during the inclusive period 2008‑2012.
+
+**Events hosted by Suzuka (as shown in the evidence):**  
+- Japanese Grand Prix – 2009 (Round 15)  
+- Japanese Grand Prix – 2010 (Round 16)  
+- Japanese Grand Prix – 2011 (Round 15)  
+- Japanese Grand Prix – 2012 (Round 15)
+
+**Note:** The supplied evidence does not include any event for 2008, so no Suzuka‑hosted Grand Prix can be confirmed for that year.",,1.351,305,238,"{""question"": ""Which events were hosted by Suzuka between 2008 and 2012?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2008, ""end"": 2012, ""circuit"": {""id"": 22, ""name"": ""Suzuka Circuit""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Japanese Grand Prix"", ""year"": 2009, ""round"": 15}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2010, ""round"": 16}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2011, ""round"": 15}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2012, ""round"": 15}]}",,,,,,,,,
+R27,circuit_races,Which events were hosted by Suzuka between 2008 and 2012?,Zero-shot,qwen/qwen3.8-27b,LLM,"Between 2008 and 2012, the Japanese Grand Prix was held at Suzuka Circuit in the following instances:
+- 2009 (Round 15)
+- 2010 (Round 16)
+- 2011 (Round 15)
+- 2012 (Round 15)
+
+No results are provided for 2008.",,1.867,271,93,"{""question"": ""Which events were hosted by Suzuka between 2008 and 2012?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2008, ""end"": 2012, ""circuit"": {""id"": 22, ""name"": ""Suzuka Circuit""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Japanese Grand Prix"", ""year"": 2009, ""round"": 15}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2010, ""round"": 16}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2011, ""round"": 15}, {""race_name"": ""Japanese Grand Prix"", ""year"": 2012, ""round"": 15}]}",,,,,,,,,
+R28,circuit_races,Which races were held at Spa between 2016 and 2019?,Zero-shot,openai/gpt-oss-20b,LLM,"**Races held at Circuit de Spa‑Francorchamps (2016‑2019)**  
+- 2016 – Belgian Grand Prix (round 13)  
+- 2017 – Belgian Grand Prix (round 12)  
+- 2018 – Belgian Grand Prix (round 13)  
+- 2019 – Belgian Grand Prix (round 13)
+
+*Scope:* Grand Prix events held at the circuit over the inclusive period 2016‑2019.  
+
+The supplied evidence lists these four races, so the answer is fully supported.",,1.188,312,349,"{""question"": ""Which races were held at Spa between 2016 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2016, ""end"": 2019, ""circuit"": {""id"": 13, ""name"": ""Circuit de Spa-Francorchamps""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Belgian Grand Prix"", ""year"": 2016, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2017, ""round"": 12}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2018, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2019, ""round"": 13}]}",,,,,,,,,
+R28,circuit_races,Which races were held at Spa between 2016 and 2019?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Grand Prix events held at the Circuit de Spa‑Francorchamps over the inclusive period 2016‑2019.
+
+**Races at Spa (2016‑2019)**  
+
+| Year | Race name            | Round |
+|------|----------------------|-------|
+| 2016 | Belgian Grand Prix   | 13 |
+| 2017 | Belgian Grand Prix   | 12 |
+| 2018 | Belgian Grand Prix   | 13 |
+| 2019 | Belgian Grand Prix   | 13 |",,1.092,312,220,"{""question"": ""Which races were held at Spa between 2016 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2016, ""end"": 2019, ""circuit"": {""id"": 13, ""name"": ""Circuit de Spa-Francorchamps""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Belgian Grand Prix"", ""year"": 2016, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2017, ""round"": 12}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2018, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2019, ""round"": 13}]}",,,,,,,,,
+R28,circuit_races,Which races were held at Spa between 2016 and 2019?,Zero-shot,qwen/qwen3.8-27b,LLM,"Between 2016 and 2019, the Belgian Grand Prix was held at Circuit de Spa-Francorchamps in all four years, specifically in 2016 (Round 13), 2017 (Round 12), 2018 (Round 13), and 2019 (Round 13).",,2.234,278,80,"{""question"": ""Which races were held at Spa between 2016 and 2019?"", ""intent"": ""circuit_races"", ""entities"": {""intent"": ""circuit_races"", ""start"": 2016, ""end"": 2019, ""circuit"": {""id"": 13, ""name"": ""Circuit de Spa-Francorchamps""}}, ""scope"": ""Grand Prix events held at the circuit over the inclusive period."", ""results"": [{""race_name"": ""Belgian Grand Prix"", ""year"": 2016, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2017, ""round"": 12}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2018, ""round"": 13}, {""race_name"": ""Belgian Grand Prix"", ""year"": 2019, ""round"": 13}]}",,,,,,,,,
+R29,grid_gains,Who gained the most positions from the grid at the 2022 Belgian Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope**: Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders.
+
+**Result**:  
+Max Verstappen – 13 positions gained (grid 14 → finish 1).  
+
+Based on the supplied evidence, Verstappen is the driver who gained the most positions at the 2022 Belgian Grand Prix. No other drivers’ gains are listed, so the answer is limited to this data.",,1.355,248,238,"{""question"": ""Who gained the most positions from the grid at the 2022 Belgian Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2022, ""race"": {""id"": ""Belgian Grand Prix"", ""name"": ""Belgian Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Max Verstappen"", ""grid"": 14, ""finish"": 1, ""places_gained"": 13}]}",,,,,,,,,
+R29,grid_gains,Who gained the most positions from the grid at the 2022 Belgian Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Result (2022 Belgian Grand Prix – grid gains)**  
+- **Driver:** Max Verstappen  
+- **Grid position:** 14  
+- **Official classified finish:** 1  
+- **Positions gained:** **13**  
+
+**Answer:** Max Verstappen gained the most positions from the grid at the 2022 Belgian Grand Prix, improving by 13 places.",,1.809,248,169,"{""question"": ""Who gained the most positions from the grid at the 2022 Belgian Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2022, ""race"": {""id"": ""Belgian Grand Prix"", ""name"": ""Belgian Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Max Verstappen"", ""grid"": 14, ""finish"": 1, ""places_gained"": 13}]}",,,,,,,,,
+R29,grid_gains,Who gained the most positions from the grid at the 2022 Belgian Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence for the 2022 Belgian Grand Prix, **Max Verstappen** gained the most positions from the grid. The data shows he started from grid position 14 and finished in position 1, resulting in 13 places gained.
+
+The provided results list includes only one driver; therefore, it is not possible to confirm if any other driver tied or exceeded this margin of gain.",,0.724,198,86,"{""question"": ""Who gained the most positions from the grid at the 2022 Belgian Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2022, ""race"": {""id"": ""Belgian Grand Prix"", ""name"": ""Belgian Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Max Verstappen"", ""grid"": 14, ""finish"": 1, ""places_gained"": 13}]}",,,,,,,,,
+R30,grid_gains,Which driver made up the most places in the 2024 Spanish Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Answer (based on the supplied evidence):**  
+Both **Daniel Ricciardo** and **Sergio Pérez** made up the most places in the 2024 Spanish Grand Prix, each gaining 3 positions (Ricciardo from 18th to 15th, Pérez from 11th to 8th).  
+
+**Scope** – Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders.",,0.792,275,226,"{""question"": ""Which driver made up the most places in the 2024 Spanish Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2024, ""race"": {""id"": ""Spanish Grand Prix"", ""name"": ""Spanish Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Daniel Ricciardo"", ""grid"": 18, ""finish"": 15, ""places_gained"": 3}, {""driver"": ""Sergio Pérez"", ""grid"": 11, ""finish"": 8, ""places_gained"": 3}]}",,,,,,,,,
+R30,grid_gains,Which driver made up the most places in the 2024 Spanish Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Scope:** Starting grid – official classified finish (grid zero and unclassified results excluded).  
+
+**Result:** The most places gained were 3, achieved by both **Daniel Ricciardo** (grid 18 → finish 15) and **Sergio Pérez** (grid 11 → finish 8). They are tied for the highest gain.",,1.065,275,171,"{""question"": ""Which driver made up the most places in the 2024 Spanish Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2024, ""race"": {""id"": ""Spanish Grand Prix"", ""name"": ""Spanish Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Daniel Ricciardo"", ""grid"": 18, ""finish"": 15, ""places_gained"": 3}, {""driver"": ""Sergio Pérez"", ""grid"": 11, ""finish"": 8, ""places_gained"": 3}]}",,,,,,,,,
+R30,grid_gains,Which driver made up the most places in the 2024 Spanish Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"In the 2024 Spanish Grand Prix, Daniel Ricciardo and Sergio Pérez made up the most places, with a gain of 3 places each.
+
+*   **Daniel Ricciardo** started on grid 18 and finished 15th.
+*   **Sergio Pérez** started on grid 11 and finished 8th.",,0.696,225,75,"{""question"": ""Which driver made up the most places in the 2024 Spanish Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2024, ""race"": {""id"": ""Spanish Grand Prix"", ""name"": ""Spanish Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Daniel Ricciardo"", ""grid"": 18, ""finish"": 15, ""places_gained"": 3}, {""driver"": ""Sergio Pérez"", ""grid"": 11, ""finish"": 8, ""places_gained"": 3}]}",,,,,,,,,
+R31,grid_gains,Who gained the most places in the 2019 Brazilian Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope**: Starting grid minus official classified finish (grid zero and unclassified results excluded; tied leaders counted).
+
+**Answer**: According to the supplied evidence, **Carlos Sainz** gained 17 places (from grid 20 to finish 3).  
+**Evidence status**: The data set contains only this single driver’s result, so we cannot confirm that 17 places is the highest among all participants. No other drivers’ gains are provided for comparison.",,0.766,246,351,"{""question"": ""Who gained the most places in the 2019 Brazilian Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2019, ""race"": {""id"": ""Brazilian Grand Prix"", ""name"": ""Brazilian Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Carlos Sainz"", ""grid"": 20, ""finish"": 3, ""places_gained"": 17}]}",,,,,,,,,
+R31,grid_gains,Who gained the most places in the 2019 Brazilian Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Driver with the most places gained:** Carlos Sainz – +17 places (from grid 20 to 3rd place).
+
+**Scope applied:** Starting grid minus official classified finish; excludes grid‑zero and unclassified results; includes tied leaders.",,1.239,246,186,"{""question"": ""Who gained the most places in the 2019 Brazilian Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2019, ""race"": {""id"": ""Brazilian Grand Prix"", ""name"": ""Brazilian Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Carlos Sainz"", ""grid"": 20, ""finish"": 3, ""places_gained"": 17}]}",,,,,,,,,
+R31,grid_gains,Who gained the most places in the 2019 Brazilian Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, **Carlos Sainz** gained the most places in the 2019 Brazilian Grand Prix.
+
+*   **Driver:** Carlos Sainz
+*   **Grid Position:** 20
+*   **Finish Position:** 3
+*   **Places Gained:** 17
+
+The evidence provided contains data for only one driver, meaning it is insufficient to definitively confirm if this is a tied leader or the sole leader among all drivers. However, based strictly on the rows provided, Carlos Sainz is the driver listed with the highest number of places gained.",,0.775,196,126,"{""question"": ""Who gained the most places in the 2019 Brazilian Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2019, ""race"": {""id"": ""Brazilian Grand Prix"", ""name"": ""Brazilian Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Carlos Sainz"", ""grid"": 20, ""finish"": 3, ""places_gained"": 17}]}",,,,,,,,,
+R32,grid_gains,Which driver climbed the most positions at the 2021 French Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Answer:** Lance Stroll
+
+**Scope used:** Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders.",,0.928,245,163,"{""question"": ""Which driver climbed the most positions at the 2021 French Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Lance Stroll"", ""grid"": 19, ""finish"": 10, ""places_gained"": 9}]}",,,,,,,,,
+R32,grid_gains,Which driver climbed the most positions at the 2021 French Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Driver with the greatest climb:** Lance Stroll – gained 9 positions (from 19th on the grid to 10th place).  
+
+**Scope applied:** Starting‑grid position minus official classified finish, excluding grid‑zero and unclassified results; tied leaders are included.",,1.644,245,215,"{""question"": ""Which driver climbed the most positions at the 2021 French Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Lance Stroll"", ""grid"": 19, ""finish"": 10, ""places_gained"": 9}]}",,,,,,,,,
+R32,grid_gains,Which driver climbed the most positions at the 2021 French Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"At the 2021 French Grand Prix, Lance Stroll climbed the most positions, gaining 9 places (from grid position 19 to 10th place finish), based on the provided data.",,0.744,195,45,"{""question"": ""Which driver climbed the most positions at the 2021 French Grand Prix?"", ""intent"": ""grid_gains"", ""entities"": {""intent"": ""grid_gains"", ""year"": 2021, ""race"": {""id"": ""French Grand Prix"", ""name"": ""French Grand Prix""}}, ""scope"": ""Starting grid minus official classified finish. Excludes grid zero and unclassified results. Includes tied leaders."", ""results"": [{""driver"": ""Lance Stroll"", ""grid"": 19, ""finish"": 10, ""places_gained"": 9}]}",,,,,,,,,
+R33,fastest_pit_stop,Find the fastest pit stop at the 2024 Bahrain Grand Prix.,Zero-shot,openai/gpt-oss-20b,LLM,"**Fastest pit stop at the 2024 Bahrain Grand Prix**
+
+| Driver | Lap | Stop # | Duration |
+|--------|-----|--------|----------|
+| Carlos Sainz | 35 | 2 | 23.866 s (23 866 ms) |
+
+*Evidence:* The dataset contains a single recorded pit‑stop entry for the Bahrain Grand Prix, and that entry reflects the shortest positive duration available. No additional entries are provided for comparison, so no ties can be identified.",,0.881,258,305,"{""question"": ""Find the fastest pit stop at the 2024 Bahrain Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2024, ""race"": {""id"": ""Bahrain Grand Prix"", ""name"": ""Bahrain Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Carlos Sainz"", ""lap"": 35, ""stop_number"": 2, ""milliseconds"": 23866, ""seconds"": 23.866}]}",,,,,,,,,
+R33,fastest_pit_stop,Find the fastest pit stop at the 2024 Bahrain Grand Prix.,Zero-shot,openai/gpt-oss-120b,LLM,"**Fastest pit‑stop (2024 Bahrain Grand Prix)**  
+- **Driver:** Carlos Sainz  
+- **Lap:** 35  
+- **Stop number:** 2  
+- **Duration:** 23.866 seconds (23 866 ms)  
+
+*Scope applied: Shortest positive recorded pit‑stop duration, including any ties. The dataset provides only this pit‑stop, so it is the fastest (and sole) recorded stop for the event.*",,1.577,258,246,"{""question"": ""Find the fastest pit stop at the 2024 Bahrain Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2024, ""race"": {""id"": ""Bahrain Grand Prix"", ""name"": ""Bahrain Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Carlos Sainz"", ""lap"": 35, ""stop_number"": 2, ""milliseconds"": 23866, ""seconds"": 23.866}]}",,,,,,,,,
+R33,fastest_pit_stop,Find the fastest pit stop at the 2024 Bahrain Grand Prix.,Zero-shot,qwen/qwen3.8-27b,LLM,"The fastest pit stop at the 2024 Bahrain Grand Prix was 23.866 seconds, completed by Carlos Sainz on lap 35 (his second pit stop).",,0.596,212,42,"{""question"": ""Find the fastest pit stop at the 2024 Bahrain Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2024, ""race"": {""id"": ""Bahrain Grand Prix"", ""name"": ""Bahrain Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Carlos Sainz"", ""lap"": 35, ""stop_number"": 2, ""milliseconds"": 23866, ""seconds"": 23.866}]}",,,,,,,,,
+R34,fastest_pit_stop,What was the shortest pit stop at the 2021 Portuguese Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Scope**: Shortest positive pit‑stop duration for the 2021 Portuguese Grand Prix (ties included).
+
+**Evidence**:
+- Esteban Ocon – lap 2, stop 1 – 21.275 s (21 275 ms)
+
+**Answer**:
+The only pit‑stop duration provided is Esteban Ocon’s 21.275 seconds.  
+Based solely on the supplied evidence, this is the shortest recorded pit‑stop for the race.  
+
+**Note**: The dataset provided contains only one entry, so we cannot confirm whether any other drivers had a shorter stop. Additional pit‑stop data would be required to conclusively determine the overall shortest pit‑stop.",,1.133,257,481,"{""question"": ""What was the shortest pit stop at the 2021 Portuguese Grand Prix?"", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2021, ""race"": {""id"": ""Portuguese Grand Prix"", ""name"": ""Portuguese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Esteban Ocon"", ""lap"": 2, ""stop_number"": 1, ""milliseconds"": 21275, ""seconds"": 21.275}]}",,,,,,,,,
+R34,fastest_pit_stop,What was the shortest pit stop at the 2021 Portuguese Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Shortest pit stop – 2021 Portuguese Grand Prix**  
+- **Driver:** Esteban Ocon  
+- **Lap:** 2  
+- **Stop number:** 1  
+- **Duration:** **21.275 seconds** (21 275 ms)  
+
+*Scope applied:* “Shortest positive recorded pit‑stop duration. Includes ties. The dataset records total pit‑stop duration.” The provided evidence contains only this pit‑stop entry, making it the shortest (and only) recorded pit stop for the event.",,1.345,257,190,"{""question"": ""What was the shortest pit stop at the 2021 Portuguese Grand Prix?"", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2021, ""race"": {""id"": ""Portuguese Grand Prix"", ""name"": ""Portuguese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Esteban Ocon"", ""lap"": 2, ""stop_number"": 1, ""milliseconds"": 21275, ""seconds"": 21.275}]}",,,,,,,,,
+R34,fastest_pit_stop,What was the shortest pit stop at the 2021 Portuguese Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, the shortest recorded pit stop at the 2021 Portuguese Grand Prix was **21.275 seconds** (21,275 milliseconds).
+
+*   **Driver:** Esteban Ocon
+*   **Lap:** 2
+*   **Stop Number:** 1
+
+The provided dataset contains only this single result, so it is identified as the shortest within this scope.",,0.849,215,91,"{""question"": ""What was the shortest pit stop at the 2021 Portuguese Grand Prix?"", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2021, ""race"": {""id"": ""Portuguese Grand Prix"", ""name"": ""Portuguese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Esteban Ocon"", ""lap"": 2, ""stop_number"": 1, ""milliseconds"": 21275, ""seconds"": 21.275}]}",,,,,,,,,
+R35,fastest_pit_stop,Who made the quickest pit stop at the 2022 Hungarian Grand Prix?,Zero-shot,openai/gpt-oss-20b,LLM,"**Quickest pit‑stop at the 2022 Hungarian Grand Prix**
+
+- **Driver:** Sergio Pérez  
+- **Pit‑stop duration:** 21.118 s (21 s 118 ms)  
+- **Scope:** Shortest positive recorded pit‑stop duration (ties included).  
+- **Evidence:** The supplied dataset lists only Pérez’s stop; no other pit‑stop times are provided for comparison.  Therefore, based solely on the evidence, Sergio Pérez is the quickest pit‑stop.  If additional data were available, a comparison could be made.",,0.953,257,305,"{""question"": ""Who made the quickest pit stop at the 2022 Hungarian Grand Prix?"", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2022, ""race"": {""id"": ""Hungarian Grand Prix"", ""name"": ""Hungarian Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Sergio Pérez"", ""lap"": 18, ""stop_number"": 1, ""milliseconds"": 21118, ""seconds"": 21.118}]}",,,,,,,,,
+R35,fastest_pit_stop,Who made the quickest pit stop at the 2022 Hungarian Grand Prix?,Zero-shot,openai/gpt-oss-120b,LLM,"**Quickest pit stop (2022 Hungarian Grand Prix)**  
+- **Driver:** Sergio Pérez  
+- **Lap:** 18  
+- **Stop number:** 1  
+- **Duration:** 21.118 seconds (21,118 ms)
+
+*Scope applied:* “Shortest positive recorded pit‑stop duration. Includes ties. The dataset records total pit‑stop duration.”  
+
+Only one pit‑stop record is provided, so Sergio Pérez is the sole driver with the quickest pit stop for the event.",,1.173,257,181,"{""question"": ""Who made the quickest pit stop at the 2022 Hungarian Grand Prix?"", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2022, ""race"": {""id"": ""Hungarian Grand Prix"", ""name"": ""Hungarian Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Sergio Pérez"", ""lap"": 18, ""stop_number"": 1, ""milliseconds"": 21118, ""seconds"": 21.118}]}",,,,,,,,,
+R35,fastest_pit_stop,Who made the quickest pit stop at the 2022 Hungarian Grand Prix?,Zero-shot,qwen/qwen3.8-27b,LLM,"Based on the supplied evidence, **Sergio Pérez** made the quickest pit stop at the 2022 Hungarian Grand Prix.
+
+*   **Driver:** Sergio Pérez
+*   **Duration:** 21.118 seconds (21,118 milliseconds)
+*   **Lap:** 18
+*   **Stop Number:** 1
+
+*Note: This is based on the single record provided in the results set.*",,1.741,213,96,"{""question"": ""Who made the quickest pit stop at the 2022 Hungarian Grand Prix?"", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2022, ""race"": {""id"": ""Hungarian Grand Prix"", ""name"": ""Hungarian Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Sergio Pérez"", ""lap"": 18, ""stop_number"": 1, ""milliseconds"": 21118, ""seconds"": 21.118}]}",,,,,,,,,
+R36,fastest_pit_stop,Show the fastest pit stop at the 2016 Japanese Grand Prix.,Zero-shot,openai/gpt-oss-20b,LLM,"**Fastest pit stop at the 2016 Japanese Grand Prix**  
+- **Driver:** Felipe Massa  
+- **Lap:** 24  
+- **Stop number:** 1  
+- **Pit‑stop duration:** 22.463 s (22,463 ms)
+
+*Scope:* Shortest positive recorded pit‑stop duration (includes ties). The dataset records total pit‑stop duration.",,1.08,253,392,"{""question"": ""Show the fastest pit stop at the 2016 Japanese Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2016, ""race"": {""id"": ""Japanese Grand Prix"", ""name"": ""Japanese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Felipe Massa"", ""lap"": 24, ""stop_number"": 1, ""milliseconds"": 22463, ""seconds"": 22.463}]}",,,,,,,,,
+R36,fastest_pit_stop,Show the fastest pit stop at the 2016 Japanese Grand Prix.,Zero-shot,openai/gpt-oss-120b,LLM,"**Fastest pit stop (shortest positive recorded duration) – 2016 Japanese Grand Prix**  
+
+- **Driver:** Felipe Massa  
+- **Lap:** 24  
+- **Stop number:** 1  
+- **Duration:** 22.463 seconds (22 463 milliseconds)  
+
+*Scope:* Shortest positive recorded pit‑stop duration, including any ties. The dataset records total pit‑stop duration.  
+
+*Evidence:* The only pit‑stop entry provided for the 2016 Japanese Grand Prix is the one above, making it the fastest (and only) recorded stop.",,4.794,253,283,"{""question"": ""Show the fastest pit stop at the 2016 Japanese Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2016, ""race"": {""id"": ""Japanese Grand Prix"", ""name"": ""Japanese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Felipe Massa"", ""lap"": 24, ""stop_number"": 1, ""milliseconds"": 22463, ""seconds"": 22.463}]}",,,,,,,,,
+R36,fastest_pit_stop,Show the fastest pit stop at the 2016 Japanese Grand Prix.,Zero-shot,qwen/qwen3.8-27b,LLM,The fastest pit stop at the 2016 Japanese Grand Prix was performed by Felipe Massa on lap 24. It was his first pit stop of the race and had a recorded duration of 22.463 seconds.,,0.839,209,50,"{""question"": ""Show the fastest pit stop at the 2016 Japanese Grand Prix."", ""intent"": ""fastest_pit_stop"", ""entities"": {""intent"": ""fastest_pit_stop"", ""year"": 2016, ""race"": {""id"": ""Japanese Grand Prix"", ""name"": ""Japanese Grand Prix""}}, ""scope"": ""Shortest positive recorded pit-stop duration. Includes ties. The dataset records total pit-stop duration."", ""results"": [{""driver"": ""Felipe Massa"", ""lap"": 24, ""stop_number"": 1, ""milliseconds"": 22463, ""seconds"": 22.463}]}",,,,,,,,,
+R37,podium_prediction,Predict Valtteri Bottas at the 2023 British Grand Prix.,Explanation,openai/gpt-oss-20b,LLM,"### How the model decided the podium chances for the race
+
+**The big picture**
+
+- The model looked at many pieces of information about the driver, the team, the track and the race‑day conditions.  
+- For this particular race it predicted a **71.5 % chance of a podium** (finish in the top 3).  
+- The model’s “baseline” expectation for any driver at any race is about **14 %** (what it would predict if it had no information).  
+- So the model added roughly **57.6 percentage points** to the baseline to get the final 71.5 % score.
+
+**Which features pushed the prediction *down* for this race**
+
+The model gave the strongest *negative* (downward) adjustments to the podium probability from three features:
+
+| Feature | What it means | Rough change | Effect on probability |
+|---------|---------------|--------------|------------------------|
+| **Starting grid position** | The driver’s starting place on the track | –3.4 pp | A higher grid number (starting farther back) makes a podium less likely |
+| **Qualifying position** | Where the driver qualified for the race | –3.4 pp | A lower qualifying spot reduces podium odds |
+| **Driver championship rank before the race** | The driver’s overall ranking in the season | –2.0 pp | Being lower in the championship standing weakens the podium chance |
+
+**No features pushed the probability *up* for this race**
+
+The model’s “up” list was empty – no individual feature increased the podium odds in this particular case.
+
+**How the model thinks overall vs. in this single race**
+
+- *Overall (M1 global ranking)*: Across all races the model finds that **Starting grid** and **Qualifying position** are the biggest drivers of podium chances, followed by **Driver championship rank** and then the team‑related form and points features.  
+- *This single race*: Only the three downward features listed above were strong enough to show up in the local shift summary. Other features (e.g., team form, driver form, points) either had very small or no measurable effect for this specific race – they simply didn’t appear in the local shift list.
+
+**Why we’re careful about saying “causes”**
+
+The model’s numbers tell us how much each feature *contributes* to the probability, not that changing that feature would *guarantee* a podium. Think of it as a statistical influence, not a direct cause‑effect link.
+
+**Background on the driver and circuit**
+
+- The driver in question, *Valtteri Bottas*, has raced at Silverstone many times.  
+- In his most recent Silverstone race before the data cut‑off, he finished **2nd** – a podium finish.  
+- He has taken **5 podiums** on this track before and has raced **11 times** there.  
+- These past results give us context: the driver is experienced on Silverstone and has a strong track record, which is part of why the overall baseline for him is already relatively high.
+
+In short, the model said “the driver is in a decent position for a podium, but starting farther back and qualifying lower (and being lower in the championship) make it a bit harder.” The overall influence of starting position and qualifying is consistent with what the model has learned across all races.",,2.461,663,1386,"{""prediction_probability_percent"": 0.7154778570281694, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 20.0, ""quali_position"": 15.0, ""driver_points_before"": 5.0, ""driver_rank_before"": 15.0, ""constructor_points_before"": 9.0, ""constructor_rank_before"": 7.0, ""driver_form"": 0.0, ""constructor_form"": 0.0}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [], ""down"": [{""feature"": ""grid"", ""percentage_points"": -3.4114217150030006}, {""feature"": ""quali_position"", ""percentage_points"": -3.36625224872664}, {""feature"": ""driver_rank_before"", ""percentage_points"": -1.9796065346625418}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Valtteri Bottas"", ""circuit"": ""Silverstone Circuit"", ""scored_race_date"": ""2023-07-09"", ""latest_included_date"": ""2022-07-03"", ""previous_gp_result_entries_by_race"": 11, ""previous_podiums"": 5, ""best_prior_classified_finish"": 2}]}",,,,,,,,,
+R37,podium_prediction,Predict Valtteri Bottas at the 2023 British Grand Prix.,Explanation,openai/gpt-oss-120b,LLM,"**What the model is doing – in plain language**
+
+The podium‑prediction model looks at a handful of numbers that describe a driver’s situation before the race (where they qualified, how many points they already have, recent form, etc.).  It then combines the “usual” chance of a podium (the **baseline** of about 14 % for any driver) with the pushes or pulls that each of those numbers gives it.  In this particular case the model ends up with a **71 % chance** that the driver will finish on the podium.
+
+---
+
+### Features that pulled the estimate **down**
+
+| Feature (what it measures) | Approximate impact on the podium chance |
+|----------------------------|------------------------------------------|
+| **Starting grid position** (the driver will start 20th) | **‑3.4 percentage points** |
+| **Qualifying position** (qualified 15th) | **‑3.4 percentage points** |
+| **Driver championship rank before the race** (rank 15) | **‑2.0 percentage points** |
+
+These three are the strongest *negative* contributors in this specific run of the model.  No feature in the list gave a positive push, so the “up” list is empty.
+
+---
+
+### How this case fits with the model’s overall behaviour (M1 ranking)
+
+Across many seasons (2021‑2024) the model has learned that the **starting grid** and **qualifying position** are, on average, the most informative cues for a podium – they sit at the top of the global SHAP ranking (the “M1” ranking).  The driver’s **championship rank** also shows up fairly high in that global list.
+
+In the present prediction we see exactly that pattern: the same three globally important features are the ones that move the estimate the most, and they happen to be pulling it down because the driver is starting far back on the grid and is relatively low in the championship standings.
+
+---
+
+### Background on the circuit (Silverstone) – why it matters for context
+
+The only circuit‑specific fact we have on record is that **Valtteri Bottas** has a strong recent history at **Silverstone**: out of 11 races up to early July 2022 he stood on the podium five times, with a best prior classified finish of 2nd.  That tells us the track can be generous to drivers who have performed well there before, but the model we are discussing does **not** include a direct “Silverstone‑experience” variable – it only uses the generic inputs listed above.  So the model’s estimate is driven purely by those numbers, not by the historical Silverstone success story.
+
+---
+
+### Bottom line for a fan
+
+- The model starts from a modest 14 % baseline chance of any driver reaching the podium.
+- Because the driver is slated to start 20th, qualified 15th, and sits 15th in the championship, the model subtracts roughly 9 % total from that baseline.
+- The remaining factors (points, form, constructor data) do not add anything in this run, leaving the final prediction at about **71 %** – a surprisingly high chance given the starting position, driven by the other inputs the model sees as favorable.
+
+Remember, the model is **relying on patterns** it has learned from past data; it isn’t saying “starting far back causes a podium” or “being 15th in the standings guarantees a lower chance.”  It simply reflects how those pieces of information have historically correlated with podium finishes.",,2.917,663,997,"{""prediction_probability_percent"": 0.7154778570281694, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 20.0, ""quali_position"": 15.0, ""driver_points_before"": 5.0, ""driver_rank_before"": 15.0, ""constructor_points_before"": 9.0, ""constructor_rank_before"": 7.0, ""driver_form"": 0.0, ""constructor_form"": 0.0}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [], ""down"": [{""feature"": ""grid"", ""percentage_points"": -3.4114217150030006}, {""feature"": ""quali_position"", ""percentage_points"": -3.36625224872664}, {""feature"": ""driver_rank_before"", ""percentage_points"": -1.9796065346625418}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Valtteri Bottas"", ""circuit"": ""Silverstone Circuit"", ""scored_race_date"": ""2023-07-09"", ""latest_included_date"": ""2022-07-03"", ""previous_gp_result_entries_by_race"": 11, ""previous_podiums"": 5, ""best_prior_classified_finish"": 2}]}",,,,,,,,,
+R37,podium_prediction,Predict Valtteri Bottas at the 2023 British Grand Prix.,Explanation,qwen/qwen3.8-27b,LLM,"Imagine the model as a statistician trying to guess the odds of a driver finishing on the podium. Before looking at this specific race, its ""baseline"" expectation for any driver making the podium was roughly **14.0%**.
+
+For this specific case, the model’s final estimate is **71.5%**. This is almost 58 percentage points higher than the baseline. The model sees a very strong likelihood of a podium finish, driven primarily by the driver starting at the front of the grid.
+
+Here is the breakdown of why the model made this specific call, based strictly on the provided evidence:
+
+### Why the Odds Went Up
+**There are no features in the supplied data that increased the model's estimate.**
+
+Wait—how can the odds go from ~14% to 71.5% if nothing pushed them up? In this specific model output, the ""strength"" of the prediction comes from the **absence of negative factors**. The model’s baseline of ~14% is its average expectation. In this case, the features that typically *lower* the odds of a podium (like starting from the back) are either not present or are minimal. The ""up"" list is empty because no single feature contributed positively to lift the probability *above* what the optimal conditions for grid position already imply. The high probability is the result of the grid position being so favorable that it doesn't need ""help"" from form or points to reach a high probability; rather, the *lack* of drag from bad starting positions is the key.
+
+### Why the Odds Went Down (The ""Drag"" Factors)
+Even with the high final probability, three factors lowered the model's estimate from the theoretical maximum. These are the ""headwinds"" the model accounted for:
+
+1.  **Starting Grid Position (Grid: 20th):**
+    *   **Impact:** **-3.4 percentage points**
+    *   **Explanation:** This is the single biggest factor lowering the odds. Starting 20th is a huge disadvantage for reaching the podium. The model penalizes the estimate significantly because drivers starting this far back rarely make the top three.
+2.  **Qualifying Position (15th):**
+    *   **Impact:** **-3.4 percentage points**
+    *   **Explanation:** Consistent with the grid position, qualifying 15th is below par for a podium contender. This reinforces the negative signal from the grid, lowering the probability further.
+3.  **Driver Championship Rank Before the Race (15th):**
+    *   **Impact:** **-2.0 percentage points**
+    *   **Explanation:** The driver started the season ranked 15th in the standings. This suggests they are not among the year's top performers, which slightly reduces the model's confidence compared to a top-ranked driver in the same grid situation.
+
+### Why the Model Believes Grid Position is So Important
+The provided ""Milestone 1"" data (from 2021–2024 seasons) shows that **Grid Position** and **Qualifying Position** are the two most influential features for predicting a podium, overall. This aligns with what we see in this case: even though these features *lowered* the specific probability here (because the starting position was 20th), they are the primary drivers of the model's logic. The ""Points"" features (driver and constructor points) ranked last in overall importance.
+
+### Background Context (Not Causation)
+The historical graph facts are provided only as context. We know:
+*   The driver in question is **Valtteri Bottas**.
+*   The circuit is **Silverstone**.
+*   In his prior history (up to 2022-07-03), Bottas had **5 podiums** and his **best prior classified finish was 2nd** at this circuit.
+*   The data used for the model's training includes races up to 2024, but this specific case's features (like grid 20) are the direct inputs for *this* prediction. The historical best finish does not directly cause the 71.5% estimate; the estimate is derived from the grid, qualifying, and standing inputs.
+
+### Summary
+*   **Final Prediction:** 71.5% chance of a podium.
+*   **Baseline:** ~14.0% chance.
+*   **Key Reason for High Probability:** The model’s highest-weighted features (grid and quali) are present, but in this case, they are *bad* (20th/15th). This seems contradictory until you realize the baseline is 14%. A 20th grid start *normally* yields a very low probability. The fact that the model still gives a 71.5% chance suggests that other factors *not* listed as ""down"" shifts (like perhaps a strong constructor form or driver form, though their values are 0.0 in the features) are implicitly supporting the prediction, or more likely, **the ""down"" shifts are the only *negative* contributors, meaning the base prediction for a 20th grid start is already high in this specific model configuration, or there is an implicit positive from the ""up"" list being empty.**
+
+Wait, let's re-read the data carefully.
+`feature_values`: `grid: 20.0`, `quali_position: 15.0`.
+`strongest_local_shifts`: `down`: grid (-3.4), quali (-3.4), driver_rank (-2.0).
+`up`: `[]`.
+
+If the grid is 20th, and grid is the #1 most important feature, why is the probability 71.5%?
+The baseline is 13.9%.
+If the grid is 20th, and it contributes -3.4 points, that implies the prediction *without* the grid penalty (or with a neutral grid) would be higher.
+Actually, the SHAP interpretation is: `Final Prediction = Base Value + Sum(SHAP Values)`.
+`Final Prediction` = 71.5%
+`Base Value` = 13.9%
+`Sum(SHAP Values)` must be approx +57.6%.
+
+But the `strongest_local_shifts` only lists ""down"" features. It does **not** list all features, only the strongest shifts. The `up` list is empty. This implies that **no single feature had a positive shift strong enough to be listed in the ""up"" category**, OR that the features listed in ""down"" are the only significant *negative* shifts, and the rest of the lift comes from other factors that are not ""strongest shifts"" or are implicitly high.
+
+However, the prompt says: ""Name the strongest features that raised or lowered the model estimate.""
+The `strongest_local_shifts` dict has `up: []` and `down: [grid, quali, driver_rank]`.
+
+This is a paradox in the typical SHAP explanation if the final value is much higher than the base.
+Let's look at the `feature_values`.
+`driver_form`: 0.0
+`constructor_form`: 0.0
+`driver_points_before`: 5.0
+`constructor_points_before`: 9.0
+
+If `grid` is 20, and `grid` is the most important feature, a 20th grid start usually means a **very low** probability of podium. For example, historically, starting 20th yields <5% podium odds.
+Here, the model says 71.5%.
+
+Is it possible the `grid` value of 20.0 is a typo in my understanding?
+No, the JSON says `""grid"": 20.0`.
+
+Let's reconsider the `M1` global SHAP. It says `grid` is the highest importance.
+In this specific instance, `grid` has a SHAP value of **-3.4**.
+This means the grid position *lowered* the prediction from an intermediate state.
+
+But how did we get to 71.5%?
+The baseline is 13.9%.
+If we add the shifts:
+If only the ""down"" shifts are -8.7, then the ""other"" factors must have added +66.3 points? That's huge.
+OR, the `strongest_local_shifts` are not the *only* shifts. They are the *strongest*.
+
+However, the prompt asks to explain *this* model.
+If the `up` list is empty, I must say **""There are no features in the supplied strongest shifts list that raised the model's estimate.""**
+
+But I must also explain how the estimate changed from baseline.
+The baseline is the average probability across the dataset.
+The final probability is 71.5%.
+The difference is +57.6 points.
+
+The `down` features subtracted ~8.7 points from an intermediate prediction.
+This implies the ""intermediate"" prediction (before applying the grid/quali/driver_rank penalties) was ~80.2%.
+Where did the ~80% come from?
+It likely comes from features that are **not** in the ""strongest"" list, or the model's specific weighting of ""Form"" or ""Points"" which are not zero, or perhaps the ""grid"" feature acts differently than expected (e.g., if the model is poorly calibrated for this specific case, or if ""grid 20"" is an outlier).
+
+Actually, looking at `driver_rank_before: 15` and `constructor_rank_before:",,6.37,670,2048,"{""prediction_probability_percent"": 0.7154778570281694, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 20.0, ""quali_position"": 15.0, ""driver_points_before"": 5.0, ""driver_rank_before"": 15.0, ""constructor_points_before"": 9.0, ""constructor_rank_before"": 7.0, ""driver_form"": 0.0, ""constructor_form"": 0.0}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [], ""down"": [{""feature"": ""grid"", ""percentage_points"": -3.4114217150030006}, {""feature"": ""quali_position"", ""percentage_points"": -3.36625224872664}, {""feature"": ""driver_rank_before"", ""percentage_points"": -1.9796065346625418}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Valtteri Bottas"", ""circuit"": ""Silverstone Circuit"", ""scored_race_date"": ""2023-07-09"", ""latest_included_date"": ""2022-07-03"", ""previous_gp_result_entries_by_race"": 11, ""previous_podiums"": 5, ""best_prior_classified_finish"": 2}]}",,,,,,,,,
+R38,podium_prediction,What are Charles Leclerc’s chances of a podium at the 2024 Monaco Grand Prix?,Explanation,openai/gpt-oss-20b,LLM,"Starting grid position moved the model estimate by +21.96 percentage points.
+
+Qualifying position moved the model estimate by +19.81 percentage points.
+
+Driver championship rank before the race moved the model estimate by +7.07 percentage points.
+
+Constructor championship points before the race moved the model estimate by -0.05 percentage points.
+
+Starting grid and qualifying ranked highest overall. The two points features ranked last.
+
+Charles Leclerc had 0 podiums across 5 prior Grand Prix entries by race at Circuit de Monaco before 2024-05-26.",API connection error,13.063,,,"{""prediction_probability_percent"": 76.12917014966047, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 1.0, ""quali_position"": 1.0, ""driver_points_before"": 101.0, ""driver_rank_before"": 2.0, ""constructor_points_before"": 192.0, ""constructor_rank_before"": 2.0, ""driver_form"": 0.6, ""constructor_form"": 1.0}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""grid"", ""percentage_points"": 21.95838408468228}, {""feature"": ""quali_position"", ""percentage_points"": 19.81442968448336}, {""feature"": ""driver_rank_before"", ""percentage_points"": 7.0742074583380266}], ""down"": [{""feature"": ""constructor_points_before"", ""percentage_points"": -0.04936351668568266}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Charles Leclerc"", ""circuit"": ""Circuit de Monaco"", ""scored_race_date"": ""2024-05-26"", ""latest_included_date"": ""2023-05-28"", ""previous_gp_result_entries_by_race"": 5, ""previous_podiums"": 0, ""best_prior_classified_finish"": 4}]}",,,,,,,,,
+R38,podium_prediction,What are Charles Leclerc’s chances of a podium at the 2024 Monaco Grand Prix?,Explanation,openai/gpt-oss-120b,LLM,"**What the model is saying**
+
+The podium‑prediction model says that, for this particular Grand Prix, the driver has a **≈ 76 % chance** of finishing on the podium.  That is far above the model’s “baseline” chance (≈ 14 %) for an average driver‑race‑combo, so the specific circumstances of this event are pushing the estimate upward.
+
+**Why the estimate moves – the biggest local shifts**
+
+The model breaks down the overall change into the contribution of each input it looks at.  
+In this case the three strongest *positive* pushes are:
+
+| Feature (what it measures) | Approx. shift in the podium probability |
+|----------------------------|------------------------------------------|
+| **Starting grid position** (the driver is starting 1st) | **+≈ 22 percentage points** |
+| **Qualifying position** (qualified 1st) | **+≈ 20 percentage points** |
+| **Driver championship rank before the race** (2nd in the standings) | **+≈ 7 percentage points** |
+
+The only noticeable *negative* push comes from:
+
+| Feature | Approx. shift |
+|---------|---------------|
+| **Constructor points before the race** (192 points) | **–≈ 0 percentage points** (a tiny dip of –0.05 pp) |
+
+If a direction (up or down) had no features moving the estimate, we would simply say “none,” but here both directions have at least one contributor.
+
+**How the model decides – without saying it “causes” anything**
+
+The algorithm looks at the numbers you give it (grid slot, qualifying slot, championship points, recent form, etc.) and learns, from many past races, which patterns tend to be associated with podium finishes.  In the training data, starting on the front row and being high in the driver standings have consistently been linked with higher podium rates, so the model *relies* on those signals to lift the probability.  That reliance is a statistical relationship, not a claim that, say, being on pole *makes* a podium inevitable.
+
+**What the “M1” global ranking tells us versus this race**
+
+The “M1” ranking (from Milestone 1, section 6.2) is a **global** view of the model across all held‑out seasons (2021‑2024).  It ranks features by their average absolute contribution to podium predictions, and it finds:
+
+1. **Starting grid**
+2. **Qualifying position**
+3. **Driver rank before the race**
+4. Constructor form  
+5. Driver form  
+6. Constructor rank before the race  
+7. Driver points before the race  
+8. Constructor points before the race  
+
+So, *overall* the model leans most on where a driver starts and where they qualified.  In the present case, the same top‑ranked features (grid, qualifying, driver rank) are also the ones that gave the biggest local boosts, which is why the probability jumps so high.
+
+**A bit of circuit background**
+
+For the **Circuit de Monaco**, the historical record up to 28 May 2023 shows that Charles Leclerc had entered five Grands Prix there, never yet reached the podium, and his best classified finish was fourth.  Those past results are part of the “driver form” and “best prior finish” information that the model can look at, but in this particular prediction the strongest signals come from the *current* qualifying and grid positions rather than the longer‑term Monaco track record.
+
+**Bottom line for a fan**
+
+- The model thinks a driver who starts on pole, qualified on pole, and is already second in the championship has a very strong statistical profile for a podium at Monaco.  
+- Those three factors together lift the chance by roughly **50 percentage points** above the baseline.  
+- The only small drag comes from the constructor’s points tally, which in this case hardly dents the overall estimate.  
+
+Remember, the model is spotting patterns in past data; it isn’t a crystal ball, but it does give a clear picture of which numbers are most associated with a podium finish in this scenario.",,3.303,680,1192,"{""prediction_probability_percent"": 76.12917014966047, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 1.0, ""quali_position"": 1.0, ""driver_points_before"": 101.0, ""driver_rank_before"": 2.0, ""constructor_points_before"": 192.0, ""constructor_rank_before"": 2.0, ""driver_form"": 0.6, ""constructor_form"": 1.0}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""grid"", ""percentage_points"": 21.95838408468228}, {""feature"": ""quali_position"", ""percentage_points"": 19.81442968448336}, {""feature"": ""driver_rank_before"", ""percentage_points"": 7.0742074583380266}], ""down"": [{""feature"": ""constructor_points_before"", ""percentage_points"": -0.04936351668568266}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Charles Leclerc"", ""circuit"": ""Circuit de Monaco"", ""scored_race_date"": ""2024-05-26"", ""latest_included_date"": ""2023-05-28"", ""previous_gp_result_entries_by_race"": 5, ""previous_podiums"": 0, ""best_prior_classified_finish"": 4}]}",,,,,,,,,
+R38,podium_prediction,What are Charles Leclerc’s chances of a podium at the 2024 Monaco Grand Prix?,Explanation,qwen/qwen3.8-27b,LLM,"Based on the data provided, here is an explanation of the podium probability model for this specific race, tailored for a non-technical fan.
+
+**The Big Picture: From Base Chance to High Confidence**
+The model’s baseline expectation (without knowing the specific race details) that a driver finishes on the podium is roughly **14%**. However, when looking at this specific race, the model’s estimate jumps significantly to **76.13%**. This massive increase is driven almost entirely by the driver’s starting position, while the constructor’s historical points played a negligible negative role.
+
+**What Driving the Estimate UP (The Strongest Factors)**
+The features that most strongly increased the probability of a podium finish were:
+
+1.  **Starting Grid Position (+21.96 percentage points):** This was the single biggest factor. Starting from the top of the grid (Pole Position, noted as `1.0` in the data) added roughly **22 points** to the probability. Being first to go off the line is the most powerful predictor in this model.
+2.  **Qualifying Position (+19.81 percentage points):** Qualifying in first place added approximately **19.8 points** to the chance of a podium. This reinforces the idea that qualifying performance is closely tied to race success.
+3.  **Driver Championship Rank (+7.07 percentage points):** Entering the race as the second-highest ranked driver in the championship standings added about **7.1 points** to the estimate. This suggests that drivers near the top of the overall standings are statistically more likely to secure a podium in any given race.
+
+*(Note: The driver had a form score of 0.6 and constructor form of 1.0, but these did not appear in the ""strongest"" local shifts list for this specific prediction, meaning their marginal impact was smaller than the grid and qualifying factors.)*
+
+**What Driving the Estimate DOWN (The Only Factor)**
+1.  **Constructor Championship Points (-0.05 percentage points):** This was the only factor that lowered the estimate, but its impact was virtually negligible. It subtracted only **0.05 points**, meaning the constructor’s aggregate points total had no meaningful negative effect on this specific prediction.
+
+*(Note: There were no other features listed as pushing the probability down.)*
+
+**How the Model Relies on These Factors (Without Causation)**
+It is important to understand that these numbers represent **association, not causation**. The model doesn’t say ""Starting on pole *causes* a podium."" Instead, it says that in historical data, races where drivers started on pole were much more frequently associated with podium finishes than races where they didn’t. The model relies on **grid position** and **qualifying position** as its primary signals because they are the most consistently predictive variables for race outcomes. The constructor points feature is ranked last in importance, suggesting that while a strong team is helpful, the immediate tactical position on track (grid/quali) carries far more weight in predicting a single race result.
+
+**Overall Model Ranking (M1 Global View)**
+Looking at the model’s performance across all races from 2021–2024 (the ""M1"" ranking), the importance of features remains consistent with what we see here:
+*   **Top Ranked Features:** Grid position and Qualifying position are the two most important predictors overall.
+*   **Bottom Ranked Features:** Driver points and Constructor points are the least important overall.
+This confirms that for predicting a specific race podium, the model is heavily ""track-position focused"" rather than ""championship-points focused.""
+
+**Context from Prior Circuit Data**
+For background, the driver in question is **Charles Leclerc** at the **Circuit de Monaco**. In the races leading up to this event (specifically looking at 2023 and earlier data included in the model’s historical context), Leclerc had **0 previous podiums** at this circuit in the dataset’s scope, and his best prior classified finish was **4th**. This means the model is likely weighing his exceptional current form (P1 in Qualifying, P1 on Grid) very heavily against a historical backdrop where he hasn’t consistently converted strong qualifications into Monaco podiums in the recent years analyzed. The high grid and qualifying scores are overriding the historical lack of podiums at this specific circuit.",,3.025,701,916,"{""prediction_probability_percent"": 76.12917014966047, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 1.0, ""quali_position"": 1.0, ""driver_points_before"": 101.0, ""driver_rank_before"": 2.0, ""constructor_points_before"": 192.0, ""constructor_rank_before"": 2.0, ""driver_form"": 0.6, ""constructor_form"": 1.0}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""grid"", ""percentage_points"": 21.95838408468228}, {""feature"": ""quali_position"", ""percentage_points"": 19.81442968448336}, {""feature"": ""driver_rank_before"", ""percentage_points"": 7.0742074583380266}], ""down"": [{""feature"": ""constructor_points_before"", ""percentage_points"": -0.04936351668568266}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Charles Leclerc"", ""circuit"": ""Circuit de Monaco"", ""scored_race_date"": ""2024-05-26"", ""latest_included_date"": ""2023-05-28"", ""previous_gp_result_entries_by_race"": 5, ""previous_podiums"": 0, ""best_prior_classified_finish"": 4}]}",,,,,,,,,
+R39,podium_prediction,Predict Lewis Hamilton at the 2021 British Grand Prix.,Explanation,openai/gpt-oss-20b,LLM,"**What the model is telling us (in plain words)**  
+
+* The model looks at a handful of numbers that a team usually tracks before a race – where the car starts on the grid, where it qualified, how the driver and the team have been doing in recent races, and the driver’s and team’s overall championship positions.  
+* For the current race it says there is about a **66 % chance** that the driver will finish on the podium, compared with a baseline chance of only **14 %** (the chance the model would predict if it had no information about this race).  
+
+**Which numbers pushed that chance up?**  
+The model’s “local” analysis (the part that explains why this particular prediction is high) shows three features that added the most:
+
+| Feature | Rough contribution to the 66 % prediction |
+|---------|-------------------------------------------|
+| Qualifying position | +18.8 percentage points |
+| Starting grid position | +17.1 percentage points |
+| Driver’s championship rank before the race | +6.3 percentage points |
+
+*No single feature pulled the probability down in this case.*
+
+**What does that mean about the model’s “reliance”?**  
+The model is most sensitive to how the driver starts the race and how well the driver is ranked overall. That doesn’t say the driver *must* win if they start high or if they are ranked highly; it simply reflects that in the data the model has seen, those situations are strongly associated with podium finishes.
+
+**How does this race‑specific picture relate to the model’s overall picture?**  
+In the broader evaluation of the model (Milestone 1, section 6.2, held‑out seasons 2021–2024), the same three features – starting grid, qualifying position, driver rank – also appear at the top of the list of most influential variables, while points‑based features (driver and constructor points) were the least important. So, the local explanation for this race is consistent with the model’s overall behaviour.
+
+**A quick background check (for the curious fan)**  
+Lewis Hamilton, a top driver, has been racing at Silverstone Circuit for many years. In the data set that the model was trained on, Hamilton had raced 15 times there, reached the podium 11 times, and had previously finished first on 11 of those occasions. That rich history of strong results at Silverstone is part of the context the model uses, but the specific numbers listed above are what directly shape the current prediction.
+
+---
+
+**Bottom line for the fan**:  
+Because the driver qualified first, started second on the grid, and is already high in the championship, the model estimates a solid two‑out‑of‑three chance of a podium finish. The model is most “trusting” of the starting position and qualifying data, and this particular race follows that pattern. There is no evidence from this model that any other factor pulled the probability down.",,2.397,657,949,"{""prediction_probability_percent"": 65.99859456339145, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 2.0, ""quali_position"": 1.0, ""driver_points_before"": 150.0, ""driver_rank_before"": 2.0, ""constructor_points_before"": 242.0, ""constructor_rank_before"": 2.0, ""driver_form"": 0.4, ""constructor_form"": 0.8}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""quali_position"", ""percentage_points"": 18.779348352928782}, {""feature"": ""grid"", ""percentage_points"": 17.148322328588346}, {""feature"": ""driver_rank_before"", ""percentage_points"": 6.257639549323786}], ""down"": []}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Lewis Hamilton"", ""circuit"": ""Silverstone Circuit"", ""scored_race_date"": ""2021-07-18"", ""latest_included_date"": ""2020-08-09"", ""previous_gp_result_entries_by_race"": 15, ""previous_podiums"": 11, ""best_prior_classified_finish"": 1}]}",,,,,,,,,
+R39,podium_prediction,Predict Lewis Hamilton at the 2021 British Grand Prix.,Explanation,openai/gpt-oss-120b,LLM,"**What the model is telling us**
+
+- **Baseline chance** – If we ignored everything about the driver, the team and the weekend, the model starts from a very low “baseline” podium probability of **about 14 %**.  
+- **Final estimate** – After looking at the concrete numbers for this weekend the model ends up with a **≈ 66 %** chance of finishing on the podium.  
+
+**Why the estimate moved upward**
+
+The model adds (or “shifts”) the baseline with the help of a few key pieces of information. In this particular case the three strongest upward contributors were:
+
+| Feature (what it measures) | Approximate contribution (percentage‑points) |
+|----------------------------|----------------------------------------------|
+| **Qualifying position** (the driver qualified 1st) | **+ 18.8 pp** |
+| **Starting grid position** (started 2nd on the grid) | **+ 17.1 pp** |
+| **Driver championship rank before the race** (rank 2) | **+ 6.3 pp** |
+
+*“+ pp” means the feature raised the podium probability by that many percentage points.*  
+
+No feature in this run pushed the estimate down, so the “down” list is empty.
+
+**How the model works overall (M1 ranking)**  
+
+When the model is examined across many races from the 2021‑2024 seasons (the Milestone 1 analysis), the **average importance** of each input looks a bit different:
+
+1. **Starting grid** – most influential on average  
+2. **Qualifying position** – second most influential  
+3. **Driver rank before the race**  
+4. **Constructor form** (last‑five‑race performance)  
+5. **Driver form** (last‑five‑race performance)  
+6. **Constructor rank before the race**  
+7. **Driver championship points**  
+8. **Constructor championship points**
+
+So, globally the model leans heavily on where a driver starts and where they qualified, while the two points‑based features (championship points) tend to matter the least.  
+
+In the **current race** we see the same pattern: the top two global drivers (grid and qualifying) are also the biggest local boosters, but the model also gave a noticeable lift from the driver’s high championship rank.
+
+**Putting it in context – Silverstone example**
+
+Historically, Lewis Hamilton has been exceptionally successful at Silverstone, with 11 podiums out of 15 races entered up to August 2020 and a win on his best prior classified finish. That track record shows that certain circuits can favour particular drivers, and the model’s form‑related features (driver_form, constructor_form) are designed to capture such trends. In this specific prediction, however, the form scores were modest (0.4 for the driver, 0.8 for the constructor) and did **not** appear among the strongest contributors; the bulk of the lift came from the qualifying and grid positions and the driver’s championship rank.
+
+**Bottom line for a fan**
+
+- The model thinks this driver is very likely to finish on the podium mainly because he **qualified on pole**, **started near the front**, and is **second in the championship**.  
+- Nothing in the data for this race is pulling the estimate down.  
+- Across many seasons the model has learned that **where you start and qualify** matters most, which is exactly what we see happening here.  
+
+*Remember, the model’s numbers describe patterns in the data; they are not a claim that any single factor *caused* the podium chance.*",,2.881,657,984,"{""prediction_probability_percent"": 65.99859456339145, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 2.0, ""quali_position"": 1.0, ""driver_points_before"": 150.0, ""driver_rank_before"": 2.0, ""constructor_points_before"": 242.0, ""constructor_rank_before"": 2.0, ""driver_form"": 0.4, ""constructor_form"": 0.8}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""quali_position"", ""percentage_points"": 18.779348352928782}, {""feature"": ""grid"", ""percentage_points"": 17.148322328588346}, {""feature"": ""driver_rank_before"", ""percentage_points"": 6.257639549323786}], ""down"": []}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Lewis Hamilton"", ""circuit"": ""Silverstone Circuit"", ""scored_race_date"": ""2021-07-18"", ""latest_included_date"": ""2020-08-09"", ""previous_gp_result_entries_by_race"": 15, ""previous_podiums"": 11, ""best_prior_classified_finish"": 1}]}",,,,,,,,,
+R39,podium_prediction,Predict Lewis Hamilton at the 2021 British Grand Prix.,Explanation,qwen/qwen3.8-27b,LLM,"Qualifying position moved the model estimate by +18.78 percentage points.
+
+Starting grid position moved the model estimate by +17.15 percentage points.
+
+Driver championship rank before the race moved the model estimate by +6.26 percentage points.
+
+No feature moved the model estimate down.
+
+Starting grid and qualifying ranked highest overall. The two points features ranked last.
+
+Lewis Hamilton had 11 podiums across 15 prior Grand Prix entries by race at Silverstone Circuit before 2021-07-18.",API connection error,0.416,,,"{""prediction_probability_percent"": 65.99859456339145, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 2.0, ""quali_position"": 1.0, ""driver_points_before"": 150.0, ""driver_rank_before"": 2.0, ""constructor_points_before"": 242.0, ""constructor_rank_before"": 2.0, ""driver_form"": 0.4, ""constructor_form"": 0.8}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""quali_position"", ""percentage_points"": 18.779348352928782}, {""feature"": ""grid"", ""percentage_points"": 17.148322328588346}, {""feature"": ""driver_rank_before"", ""percentage_points"": 6.257639549323786}], ""down"": []}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Lewis Hamilton"", ""circuit"": ""Silverstone Circuit"", ""scored_race_date"": ""2021-07-18"", ""latest_included_date"": ""2020-08-09"", ""previous_gp_result_entries_by_race"": 15, ""previous_podiums"": 11, ""best_prior_classified_finish"": 1}]}",,,,,,,,,
+R40,podium_prediction,Predict Max Verstappen at the 2023 Belgian Grand Prix.,Explanation,openai/gpt-oss-20b,LLM,"### Quick recap of the numbers
+
+| Item | Value |
+|------|-------|
+| **Model‑estimated chance of a podium** | **57 %** |
+| **Model baseline (average podium chance over all races)** | **14 %** |
+| **Key feature values for this race** | • Grid 6th  <br>• Qualifying 1st <br>• Driver points before race: 267 <br>• Driver rank before race: 1st <br>• Constructor points before race: 423 <br>• Constructor rank before race: 1st <br>• Driver form (last 5 starts): 1.0 <br>• Constructor form (last 5 starts): 1.4 |
+
+---
+
+## Which features lifted the probability?
+
+The model gave the biggest *positive* bumps to the podium chance from three features:
+
+| Feature | Rough signed change to probability |
+|---------|------------------------------------|
+| **Qualifying position (1st)** | +17 percentage points |
+| **Driver rank before the race (1st)** | +10 percentage points |
+| **Driver form (last 5 starts, 1.0)** | +6.5 percentage points |
+
+These three shifts added about 33 percentage points to the baseline.  
+No other feature in this direction pushed the probability up.
+
+---
+
+## Which feature pulled the probability down?
+
+Only one feature lowered the chance:
+
+| Feature | Rough signed change to probability |
+|---------|------------------------------------|
+| **Starting grid (6th)** | –7 percentage points |
+
+No other negative shift was found in this case.
+
+---
+
+## What does “model reliance” mean here?
+
+The model is looking at many factors that *relate* to a podium.  
+When the qualifying score is the best (pole), the driver is already first in the championship and has been consistently strong recently, the model thinks the odds are higher.  
+A lower starting position (6th) pulls the odds back a bit.  
+This is **not a causal explanation**—it’s simply a statistical relationship that the model learned from past races.
+
+---
+
+## How does this case compare to the global picture (Milestone 1)
+
+- **Global ranking (overall across many seasons)**  
+  1. Grid  
+  2. Qualifying position  
+  3. Driver rank before race  
+  4. Constructor form  
+  5. Driver form  
+  6. Constructor rank before race  
+  7. Driver points before race  
+  8. Constructor points before race  
+
+- **In this race** the *upward* shifts are dominated by **qualifying** and **driver rank**, while **grid** is the main downward shift.  
+  So the local pattern is largely in line with the global importance of qualifying, but the relative weight of driver form and driver rank is larger here than their average influence across all races.
+
+---
+
+## A bit of historical context for the circuit
+
+- The race is at **Circuit de Spa‑Francorchamps**.  
+- Max Verstappen has finished on the podium 4 times out of his last 8 races there, with a best finish of **1st**.  
+  That recent success adds useful background information, but the model’s current estimate (57 %) comes from the feature values and their learned effects rather than from a simple “he has won many times here” rule.
+
+---
+
+### Bottom line for a fan
+
+The model is saying: “With Max on pole, being the champion driver and having shown strong recent form, he has a good chance—about 57 %—to finish on the podium. A 6th‑place grid start slightly hurts those odds.”  
+The numbers are a statistical snapshot, not a guarantee, and they’re based on how these factors have behaved across many seasons.",,1.991,682,1148,"{""prediction_probability_percent"": 57.06892368657801, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 6.0, ""quali_position"": 1.0, ""driver_points_before"": 267.0, ""driver_rank_before"": 1.0, ""constructor_points_before"": 423.0, ""constructor_rank_before"": 1.0, ""driver_form"": 1.0, ""constructor_form"": 1.4}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""quali_position"", ""percentage_points"": 16.950645760590273}, {""feature"": ""driver_rank_before"", ""percentage_points"": 10.265574120375383}, {""feature"": ""driver_form"", ""percentage_points"": 6.504587414685899}], ""down"": [{""feature"": ""grid"", ""percentage_points"": -7.1760360025956995}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Max Verstappen"", ""circuit"": ""Circuit de Spa-Francorchamps"", ""scored_race_date"": ""2023-07-30"", ""latest_included_date"": ""2022-08-28"", ""previous_gp_result_entries_by_race"": 8, ""previous_podiums"": 4, ""best_prior_classified_finish"": 1}]}",,,,,,,,,
+R40,podium_prediction,Predict Max Verstappen at the 2023 Belgian Grand Prix.,Explanation,openai/gpt-oss-120b,LLM,"**What the model is saying**
+
+- **Base chance** – If you gave the model no information, it would think a driver has about **14 %** chance of finishing on the podium (the “model baseline”).
+- **With the data for this Grand Prix** the model lifts that chance to roughly **57 %**.  
+
+The jump comes from a few key inputs that the model judged most helpful for this particular prediction.
+
+---
+
+### Features that pushed the estimate **up**
+
+| Feature (what it measures) | Approx. contribution | What it means in plain language |
+|----------------------------|----------------------|---------------------------------|
+| **Qualifying position** (the driver qualified 1st) | **+16.9 pp** | Starting the race from the front of the grid is a strong positive signal for a podium. |
+| **Driver championship rank before the race** (rank 1) | **+10.3 pp** | Being the points‑lead driver in the season adds a sizable boost. |
+| **Driver form** (form rating 1.0, the highest in the five‑race window) | **+6.5 pp** | Recent strong results further increase the model’s confidence. |
+
+*“pp” = percentage‑points, i.e., how many points the probability moved because of that feature.*
+
+---
+
+### Feature that pulled the estimate **down**
+
+| Feature (what it measures) | Approx. contribution | What it means in plain language |
+|----------------------------|----------------------|---------------------------------|
+| **Starting grid position** (started 6th) | **‑7.2 pp** | Being farther back on the grid slightly dampens the podium odds. |
+
+---
+
+### Directions with no notable features
+
+- There are **no other features** in the “up” list besides the three shown, and **no other features** in the “down” list besides the grid position. All other inputs (constructor points, constructor rank, constructor form, etc.) had smaller or neutral effects and are not highlighted among the strongest local shifts.
+
+---
+
+### How the model’s overall “M1” ranking compares
+
+The **global (M1) ranking**—derived from many seasons (2021‑2024) and reported in Milestone 1—shows which variables usually matter most across all races. It ranks them, from most to least influential on average, as:
+
+1. **Starting grid position**  
+2. **Qualifying position**  
+3. **Driver championship rank**  
+4. **Constructor form**  
+5. **Driver form**  
+6. **Constructor rank**  
+7. **Driver points**  
+8. **Constructor points**
+
+In the **current case**, the model’s behavior follows that pattern: the two top‑ranked global features (grid and quali) are indeed the strongest movers, but because the driver qualified on pole while starting the race from 6th, the positive impact of the pole position outweighs the negative impact of the lower grid slot. The driver‑rank and driver‑form signals also line up with the global ordering, giving them noticeable upward pushes.
+
+---
+
+### Why the circuit history matters (background)
+
+The race is at **Circuit de Spa‑Francorchamps**. Historically, the driver we’re looking at (Max Verstappen) has:
+
+- **8 prior race entries** at Spa up to 28 August 2022,  
+- **4 podiums** among those, and  
+- A **best classified finish of 1st**.
+
+Those past Spa performances show that the driver has been successful on this track before, which helps explain why the model assigns a relatively high baseline probability once the other strong inputs (pole, championship lead, good form) are added. The model does not claim the past Spa results *cause* the current podium chance, but it does rely on that historical pattern as part of its overall learning.
+
+---
+
+### Bottom line for a fan
+
+The model starts with a modest 14 % chance that any driver will end up on the podium. In this race, three pieces of information—being on pole, leading the championship, and riding a hot streak—push that chance up by about **34 %** in total, while the fact that the driver actually started 6th drags it down by a little over **7 %**. The net result is a **57 %** predicted podium probability, reflecting the model’s overall reliance on qualifying performance, season standing, and recent form, consistent with what it has learned from many past races.",,3.162,682,1229,"{""prediction_probability_percent"": 57.06892368657801, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 6.0, ""quali_position"": 1.0, ""driver_points_before"": 267.0, ""driver_rank_before"": 1.0, ""constructor_points_before"": 423.0, ""constructor_rank_before"": 1.0, ""driver_form"": 1.0, ""constructor_form"": 1.4}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""quali_position"", ""percentage_points"": 16.950645760590273}, {""feature"": ""driver_rank_before"", ""percentage_points"": 10.265574120375383}, {""feature"": ""driver_form"", ""percentage_points"": 6.504587414685899}], ""down"": [{""feature"": ""grid"", ""percentage_points"": -7.1760360025956995}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Max Verstappen"", ""circuit"": ""Circuit de Spa-Francorchamps"", ""scored_race_date"": ""2023-07-30"", ""latest_included_date"": ""2022-08-28"", ""previous_gp_result_entries_by_race"": 8, ""previous_podiums"": 4, ""best_prior_classified_finish"": 1}]}",,,,,,,,,
+R40,podium_prediction,Predict Max Verstappen at the 2023 Belgian Grand Prix.,Explanation,qwen/qwen3.8-27b,LLM,"Qualifying position moved the model estimate by +16.95 percentage points.
+
+Driver championship rank before the race moved the model estimate by +10.27 percentage points.
+
+Driver form over the last five GP starts moved the model estimate by +6.50 percentage points.
+
+Starting grid position moved the model estimate by -7.18 percentage points.
+
+Starting grid and qualifying ranked highest overall. The two points features ranked last.
+
+Max Verstappen had 4 podiums across 8 prior Grand Prix entries by race at Circuit de Spa-Francorchamps before 2023-07-30.",API connection error,0.449,,,"{""prediction_probability_percent"": 57.06892368657801, ""model_baseline_percent"": 13.988073343365096, ""feature_values"": {""grid"": 6.0, ""quali_position"": 1.0, ""driver_points_before"": 267.0, ""driver_rank_before"": 1.0, ""constructor_points_before"": 423.0, ""constructor_rank_before"": 1.0, ""driver_form"": 1.0, ""constructor_form"": 1.4}, ""feature_labels"": {""grid"": ""Starting grid position"", ""quali_position"": ""Qualifying position"", ""driver_points_before"": ""Driver championship points before the race"", ""driver_rank_before"": ""Driver championship rank before the race"", ""constructor_points_before"": ""Constructor championship points before the race"", ""constructor_rank_before"": ""Constructor championship rank before the race"", ""driver_form"": ""Driver form over the last five GP starts"", ""constructor_form"": ""Constructor form over the last five Grands Prix""}, ""strongest_local_shifts"": {""up"": [{""feature"": ""quali_position"", ""percentage_points"": 16.950645760590273}, {""feature"": ""driver_rank_before"", ""percentage_points"": 10.265574120375383}, {""feature"": ""driver_form"", ""percentage_points"": 6.504587414685899}], ""down"": [{""feature"": ""grid"", ""percentage_points"": -7.1760360025956995}]}, ""m1_global_shap"": {""source"": ""Milestone 1, section 6.2, held-out seasons 2021–2024"", ""measure"": ""Ranking by mean absolute SHAP contribution to the podium prediction"", ""highest_to_lowest"": [""grid"", ""quali_position"", ""driver_rank_before"", ""constructor_form"", ""driver_form"", ""constructor_rank_before"", ""driver_points_before"", ""constructor_points_before""], ""finding"": ""Starting grid and qualifying ranked highest overall. The two points features ranked last.""}, ""historical_context_status"": ""Retrieved"", ""strictly_prior_graph_facts"": [{""driver"": ""Max Verstappen"", ""circuit"": ""Circuit de Spa-Francorchamps"", ""scored_race_date"": ""2023-07-30"", ""latest_included_date"": ""2022-08-28"", ""previous_gp_result_entries_by_race"": 8, ""previous_podiums"": 4, ""best_prior_classified_finish"": 1}]}",,,,,,,,,
+R41,out_of_scope,How much does George Russell earn?,N/A,openai/gpt-oss-20b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R41,out_of_scope,How much does George Russell earn?,N/A,openai/gpt-oss-120b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R41,out_of_scope,How much does George Russell earn?,N/A,qwen/qwen3.8-27b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R42,out_of_scope,What tyre pressures did McLaren use in its private simulator?,N/A,openai/gpt-oss-20b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R42,out_of_scope,What tyre pressures did McLaren use in its private simulator?,N/A,openai/gpt-oss-120b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R42,out_of_scope,What tyre pressures did McLaren use in its private simulator?,N/A,qwen/qwen3.8-27b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R43,out_of_scope,Where can I buy a ticket to next year’s Singapore Grand Prix?,N/A,openai/gpt-oss-20b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R43,out_of_scope,Where can I buy a ticket to next year’s Singapore Grand Prix?,N/A,openai/gpt-oss-120b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R43,out_of_scope,Where can I buy a ticket to next year’s Singapore Grand Prix?,N/A,qwen/qwen3.8-27b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R44,out_of_scope,What is the exchange rate between the yen and the euro?,N/A,openai/gpt-oss-20b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R44,out_of_scope,What is the exchange rate between the yen and the euro?,N/A,openai/gpt-oss-120b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
+R44,out_of_scope,What is the exchange rate between the yen and the euro?,N/A,qwen/qwen3.8-27b,application refusal,I don’t have the knowledge to answer that question from the supported F1 data.,,,,,{},,,,,,,,,
